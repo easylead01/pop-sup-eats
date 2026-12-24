@@ -1,6 +1,6 @@
 import { Plus, Minus, Flame, ChefHat } from 'lucide-react';
 import { Product } from '@/data/products';
-import { getProductImageForProduct, isFullFramePhoto } from '@/lib/images';
+import { getProductImageForProduct, photoFitClass, PHOTO_BACKDROP } from '@/lib/images';
 import { useUIStore } from '@/store/uiStore';
 import { useCartStore } from '@/store/cartStore';
 import { useProductImageContext } from '@/components/ProductImageProvider';
@@ -33,32 +33,6 @@ const ProductCard = ({ product }: ProductCardProps) => {
   const showTempura =
     (isTempura && product.category !== 'sets') ||
     (product.category === 'sets' && product.id === '133');
-  const isContainCategory =
-    product.category === 'rolls' ||
-    product.category === 'sushi' ||
-    product.category === 'sets' ||
-    product.category === 'wok' ||
-    product.category === 'pizza' ||
-    product.category === 'snacks' ||
-    product.category === 'salads' ||
-    product.category === 'sauces';
-  const paddingClass =
-    product.category === 'pizza' || product.category === 'snacks' ? 'p-4' : 'p-2';
-  const isTyahan =
-    product.category === 'wok' &&
-    ((product.productUrl && /ris-?tahan/i.test(product.productUrl)) ||
-      /т[яа]хан/i.test(product.name) ||
-      ['342', '343', '344'].includes(product.id));
-  const finalPadding =
-    isTyahan ? 'p-4' : paddingClass;
-  const scaleClass =
-    product.category === 'pizza' || product.category === 'snacks'
-      ? 'scale-[0.8]'
-      : isTyahan
-      ? 'scale-[0.7]'
-      : '';
-
-  const isFullFrame = isFullFramePhoto(product);
 
   const handleAddToCart = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -71,15 +45,13 @@ const ProductCard = ({ product }: ProductCardProps) => {
       onClick={() => setSelectedProduct(product)}
     >
       {/* Image */}
-      <div className="relative aspect-square overflow-hidden bg-secondary/30">
+      <div className={`relative aspect-square overflow-hidden ${PHOTO_BACKDROP}`}>
         <img
           src={imageUrl}
           alt={product.name}
           loading="lazy"
           decoding="async"
-          className={`w-full h-full transition-transform duration-300 group-hover:scale-105 ${
-            isContainCategory && !isFullFrame ? `object-contain ${finalPadding} ${scaleClass}` : 'object-cover'
-          }`}
+          className={`w-full h-full transition-transform duration-300 group-hover:scale-105 ${photoFitClass(product)}`}
         />
         
         {quantity === 0 && <button
@@ -135,18 +107,18 @@ const ProductCard = ({ product }: ProductCardProps) => {
         <div className="flex items-center justify-between mt-auto pt-2">
           <span className="text-sm text-muted-foreground">
             <span className="md:hidden">
-              {product.pieces ? (
+              {product.pieces && product.weight ? (
                 <>
                   {`${product.pieces} /`}
                   <br />
                   {product.weight}
                 </>
               ) : (
-                product.weight
+                product.pieces || product.weight
               )}
             </span>
             <span className="hidden md:inline">
-              {product.pieces && `${product.pieces} / `}{product.weight}
+              {[product.pieces, product.weight].filter(Boolean).join(' / ')}
             </span>
           </span>
           

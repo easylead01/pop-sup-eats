@@ -46,11 +46,21 @@ export const getProductImage = (imageKey: string): string => {
   return productImages[imageKey] || defaultProductImage;
 };
 
-/** Новые фото сняты на цветном фоне: их показываем во всю карточку, без полей */
-export const isFullFramePhoto = (product: Product): boolean => product.image.startsWith('/images/menu/');
+/**
+ * Фото товара всегда заполняет рамку целиком, без белых полей.
+ * У лапши фото на белом: белый фон растворяем в тёплой подложке (PHOTO_BACKDROP).
+ */
+export const PHOTO_BACKDROP = 'bg-[#F6E1B8]';
+export const photoFitClass = (product: Product): string => {
+  // Своих фото у соусов пока нет: общая плошка с соусом по центру подложки
+  if (product.category === 'sauces') return 'object-contain p-[27%] mix-blend-multiply';
+  if (product.category === 'wok' && product.image.startsWith('/images/goods/')) return 'object-cover mix-blend-multiply';
+  return product.category === 'pizza' ? 'object-cover object-bottom' : 'object-cover';
+};
 
 export const getProductImageForProduct = (product: Product): string => {
   const imageKey = product.image;
+  if (product.category === 'sauces' && !imageKey.startsWith('/')) return saucesCategoryImage;
   if (!imageKey) return defaultProductImage;
   if (imageKey.startsWith('http')) return imageKey;
   if (imageKey.startsWith('/')) {

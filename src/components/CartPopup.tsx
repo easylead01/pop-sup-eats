@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { X, Minus, Plus, Trash2, ShoppingBag, TicketPercent, Check } from 'lucide-react';
 import { useCartStore, formatRub, computeSummary, MIN_ORDER, FREE_DELIVERY_FROM } from '@/store/cartStore';
 import { useUIStore } from '@/store/uiStore';
-import { getProductImageForProduct } from '@/lib/images';
+import { getProductImageForProduct, photoFitClass, PHOTO_BACKDROP } from '@/lib/images';
 import { Product } from '@/data/products';
 import { useSwipeClose } from '@/hooks/useSwipeClose';
 import { useProductImageContext } from '@/components/ProductImageProvider';
@@ -256,8 +256,8 @@ const CartPopup = () => {
               {items.map((item, index) => <div key={item.product.id} className="flex gap-4 p-3 bg-muted/50 rounded-2xl animate-fade-in" style={{
             animationDelay: `${index * 50}ms`
           }}>
-                  <div className="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0">
-                    <img src={getImageUrl(item.product)} alt={item.product.name} className="w-full h-full object-cover" />
+                  <div className={`w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 ${PHOTO_BACKDROP}`}>
+                    <img src={getImageUrl(item.product)} alt={item.product.name} className={`w-full h-full ${photoFitClass(item.product)}`} />
                   </div>
                   <div className="flex-1 min-w-0">
                     <h4 className="font-medium text-sm line-clamp-2 mb-1">
@@ -326,8 +326,8 @@ const CartPopup = () => {
               {items.map((item, index) => <div key={item.product.id} className="flex gap-4 p-3 bg-muted/50 rounded-2xl animate-fade-in" style={{
             animationDelay: `${index * 50}ms`
           }}>
-                  <div className="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0">
-                    <img src={getImageUrl(item.product)} alt={item.product.name} className="w-full h-full object-cover" />
+                  <div className={`w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 ${PHOTO_BACKDROP}`}>
+                    <img src={getImageUrl(item.product)} alt={item.product.name} className={`w-full h-full ${photoFitClass(item.product)}`} />
                   </div>
                   <div className="flex-1 min-w-0">
                     <h4 className="font-medium text-sm line-clamp-2 mb-1">

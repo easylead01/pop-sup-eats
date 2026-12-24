@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { X, Heart, Minus, Plus, AlertCircle, Ruler } from 'lucide-react';
 import { useUIStore } from '@/store/uiStore';
 import { useCartStore } from '@/store/cartStore';
-import { getProductImage, getProductImageForProduct, isFullFramePhoto } from '@/lib/images';
+import { getProductImage, getProductImageForProduct, photoFitClass, PHOTO_BACKDROP } from '@/lib/images';
 import { useSwipeClose } from '@/hooks/useSwipeClose';
 import { toast } from '@/hooks/use-toast';
 import { useIsMobile } from '@/hooks/use-mobile';
@@ -68,7 +68,6 @@ const ProductPopup = () => {
   
 
   if (!selectedProduct) return null;
-  const isFullFrame = isFullFramePhoto(selectedProduct);
   const desc = (selectedProduct.description || '').trim();
   const normalizeText = (t: string) =>
     t
@@ -136,13 +135,12 @@ const ProductPopup = () => {
             ${isClosing ? 'opacity-0 scale-95' : 'animate-fade-in'}`}
         >
           <div className={`flex ${hasSet ? 'h-[min(520px,calc(100vh-64px-280px),40vw)]' : 'h-[min(760px,calc(100vh-64px),52vw)]'}`}>
-          {/* Фото на отдельной мягкой панели: тёплый светлый фон, скругления, тонкий контур */}
-          <div className="h-full aspect-square flex-shrink-0 p-3">
-          <div className="relative h-full w-full rounded-[22px] overflow-hidden ring-1 ring-black/[0.05] bg-[radial-gradient(120%_90%_at_50%_35%,#fbfaf8_0%,#f3f1ed_55%,#ebe8e3_100%)]">
+          {/* Фото вплотную к краям окна, без белой рамки */}
+          <div className={`relative h-full aspect-square flex-shrink-0 overflow-hidden ${PHOTO_BACKDROP}`}>
             <img
               src={imageUrl}
               alt={selectedProduct.name}
-              className={`w-full h-full ${isFullFrame ? 'object-cover' : 'object-contain p-8 mix-blend-multiply'}`}
+              className={`w-full h-full ${photoFitClass(selectedProduct)}`}
             />
             <button
               type="button"
@@ -168,7 +166,6 @@ const ProductPopup = () => {
               )}
             </div>
           </div>
-          </div>
 
           <div className={`${hasSet ? 'w-[480px]' : 'w-[min(480px,calc(100vw-64px-min(760px,calc(100vh-64px),52vw)))]'} flex flex-col pl-8 pr-8 pt-10 pb-7`}>
             <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain pr-2 product-popup-scroll">
@@ -182,7 +179,7 @@ const ProductPopup = () => {
                   </span>
                 )}
                 {selectedProduct.pieces && <span>{selectedProduct.pieces}</span>}
-                <span>{selectedProduct.weight}</span>
+                {selectedProduct.weight && <span>{selectedProduct.weight}</span>}
                 {selectedProduct.calories && (
                   <span className="flex items-center gap-1">
                     {selectedProduct.calories} ккал
@@ -258,18 +255,18 @@ const ProductPopup = () => {
         `}
         {...swipeHandlers}
       >
-        {/* Drag Handle */}
-        <div className="flex justify-center pt-3 pb-1 absolute top-0 left-0 right-0 z-20">
-          <div className="w-10 h-1 bg-muted-foreground/30 rounded-full" />
+        {/* Полоска для смахивания лежит поверх фото */}
+        <div className="flex justify-center pt-2.5 pb-1 absolute top-0 left-0 right-0 z-20 pointer-events-none">
+          <div className="w-10 h-1 bg-white/90 rounded-full shadow-[0_0_3px_rgba(0,0,0,0.25)]" />
         </div>
 
-        <div className="flex flex-col max-h-[95vh] relative product-popup-scroll">
+        <div className="flex flex-col max-h-[95vh] relative product-popup-scroll scrollbar-hide">
           {/* Image */}
-          <div className="relative bg-secondary/20 flex-shrink-0 mt-4">
+          <div className={`relative flex-shrink-0 ${PHOTO_BACKDROP}`}>
             <img
               src={imageUrl}
               alt={selectedProduct.name}
-              className={`w-full ${isFullFrame ? 'aspect-square object-cover' : 'h-auto object-contain p-2'}`}
+              className={`block w-full aspect-square ${photoFitClass(selectedProduct)}`}
             />
             
           {/* Favorite */}
@@ -305,7 +302,7 @@ const ProductPopup = () => {
                 </span>
               )}
               {selectedProduct.pieces && <span>{selectedProduct.pieces}</span>}
-              <span>{selectedProduct.weight}</span>
+              {selectedProduct.weight && <span>{selectedProduct.weight}</span>}
               {selectedProduct.calories && (
                 <span className="flex items-center gap-1">
                   {selectedProduct.calories} ккал

@@ -63,7 +63,6 @@ const SetCompositionRow = ({ items, onOpen, compact = false }: Props) => {
           {items.map((item, index) => {
             const linked = item.productId ? getProduct(item.productId) : undefined;
             const img = linked?.image || item.image;
-            const isFullFrame = !!img?.startsWith('/images/menu/');
             const meta = item.pieces;
             const desc = linked ? linked.ingredients.join(', ') : '';
             const clickable = !!(linked && onOpen);
@@ -75,7 +74,7 @@ const SetCompositionRow = ({ items, onOpen, compact = false }: Props) => {
                       src={getProductImage(img)}
                       alt=""
                       loading="lazy"
-                      className={`w-full h-full ${isFullFrame ? 'object-cover' : 'object-contain'}`}
+                      className="w-full h-full object-cover"
                     />
                   ) : (
                     <span className="text-4xl" aria-hidden>{/кола|сок/i.test(item.name) ? '🥤' : '🍣'}</span>
