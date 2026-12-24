@@ -7,31 +7,18 @@ import { getProductImage } from '@/lib/images';
 /**
  * «Состав сета» как у Фарфора: заголовок и ряд карточек роллов с прокруткой вбок.
  * Карточки разделены тонкими линиями; стрелки появляются, когда есть куда листать.
- * variant="mybox" — в стиле окна MyBox (фото на светлой плашке, метка «x1»).
  */
-
-const countLabel = (item: SetComponent, linked?: Product) => {
-  if (item.pieces && linked?.pieces && item.pieces !== linked.pieces) {
-    const a = parseInt(item.pieces, 10);
-    const b = parseInt(linked.pieces, 10);
-    if (a && b && a * 2 === b) return 'x½';
-  }
-  if (!linked && item.pieces && /^\d+ шт$/.test(item.pieces)) return `x${parseInt(item.pieces, 10)}`;
-  return 'x1';
-};
 
 type Props = {
   items: SetComponent[];
-  variant?: 'default' | 'mybox';
   onOpen?: (p: Product) => void;
   compact?: boolean;
 };
 
-const SetCompositionRow = ({ items, variant = 'default', onOpen, compact = false }: Props) => {
+const SetCompositionRow = ({ items, onOpen, compact = false }: Props) => {
   const scroller = useRef<HTMLUListElement>(null);
   const [canLeft, setCanLeft] = useState(false);
   const [canRight, setCanRight] = useState(false);
-  const isMybox = variant === 'mybox';
 
   const update = useCallback(() => {
     const el = scroller.current;
@@ -64,7 +51,7 @@ const SetCompositionRow = ({ items, variant = 'default', onOpen, compact = false
 
   return (
     <section className="relative">
-      <h3 className={isMybox ? 'text-[20px] leading-[24px] font-normal mb-4' : `${compact ? 'text-lg' : 'text-xl'} font-bold mb-4`}>
+      <h3 className={`${compact ? 'text-lg' : 'text-xl'} font-bold mb-4`}>
         Состав сета
       </h3>
 
@@ -75,47 +62,40 @@ const SetCompositionRow = ({ items, variant = 'default', onOpen, compact = false
         >
           {items.map((item, index) => {
             const linked = item.productId ? getProduct(item.productId) : undefined;
-            const img = (isMybox ? linked?.detailImage : undefined) || linked?.image || item.image;
-            const meta = linked ? `${linked.pieces ?? ''}${linked.pieces ? ' / ' : ''}${linked.weight.replace(' гр', ' г')}` : item.pieces;
+            const img = linked?.image || item.image;
+            const isFullFrame = !!img?.startsWith('/images/menu/');
+            const meta = item.pieces;
             const desc = linked ? linked.ingredients.join(', ') : '';
             const clickable = !!(linked && onOpen);
             const body = (
               <>
-                <div className={`relative ${imgBox} ${isMybox ? (compact ? 'w-[72px]' : 'w-[84px]') : 'w-full'} flex items-center`}>
-                  {isMybox ? (
-                    <div className="w-full h-full rounded-[13px] overflow-hidden bg-[#E7EEEE] flex items-center justify-center">
-                      {img ? (
-                        <img src={getProductImage(img)} alt="" loading="lazy" className="w-full h-full object-cover" />
-                      ) : (
-                        <span className="text-3xl" aria-hidden>🍣</span>
-                      )}
-                    </div>
-                  ) : img ? (
-                    <img src={getProductImage(img)} alt="" loading="lazy" className="h-full max-w-full object-contain object-left" />
+                <div className={`${imgBox} aspect-square rounded-[14px] overflow-hidden flex items-center justify-center`}>
+                  {img ? (
+                    <img
+                      src={getProductImage(img)}
+                      alt=""
+                      loading="lazy"
+                      className={`w-full h-full ${isFullFrame ? 'object-cover' : 'object-contain'}`}
+                    />
                   ) : (
-                    <span className="text-4xl" aria-hidden>🍣</span>
-                  )}
-                  {isMybox && (
-                    <span className="absolute -right-1.5 bottom-0 bg-white border border-black rounded-full px-1.5 pt-[3px] pb-[4px] text-[10px] leading-[12px]">
-                      {countLabel(item, linked)}
-                    </span>
+                    <span className="text-4xl" aria-hidden>{/кола|сок/i.test(item.name) ? '🥤' : '🍣'}</span>
                   )}
                 </div>
-                <div className={`mt-3 ${isMybox ? 'text-[16px] leading-[20px]' : 'font-semibold text-[15px] leading-[20px]'} line-clamp-2 ${clickable ? 'group-hover:underline' : ''}`}>
+                <div className={`mt-3 font-semibold text-[15px] leading-[20px] line-clamp-2 ${clickable ? 'group-hover:underline' : ''}`}>
                   {item.name}
                 </div>
                 {desc && (
-                  <div className={`mt-1.5 text-[13px] leading-[17px] ${isMybox ? 'text-black/55' : 'text-muted-foreground'} line-clamp-4`}>
+                  <div className={`mt-1.5 text-[13px] leading-[17px] text-muted-foreground line-clamp-4`}>
                     {desc}
                   </div>
                 )}
-                {meta && <div className={`mt-2 text-[13px] leading-[16px] ${isMybox ? 'text-black' : 'text-muted-foreground'}`}>{meta}</div>}
+                {meta && <div className={`mt-2 text-[13px] leading-[16px] text-muted-foreground`}>{meta}</div>}
               </>
             );
             return (
               <li
                 key={`${item.name}-${index}`}
-                className={`${cardW} flex-shrink-0 px-5 first:pl-0 border-l first:border-l-0 ${isMybox ? 'border-black/10' : 'border-border'}`}
+                className={`${cardW} flex-shrink-0 px-5 first:pl-0 border-l first:border-l-0 border-border`}
               >
                 {clickable ? (
                   <button type="button" onClick={() => onOpen!(linked!)} className="group block w-full text-left">

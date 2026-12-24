@@ -1,6 +1,6 @@
 import { Plus, Minus, Flame, ChefHat } from 'lucide-react';
 import { Product } from '@/data/products';
-import { getProductImageForProduct } from '@/lib/images';
+import { getProductImageForProduct, isFullFramePhoto } from '@/lib/images';
 import { useUIStore } from '@/store/uiStore';
 import { useCartStore } from '@/store/cartStore';
 import { useProductImageContext } from '@/components/ProductImageProvider';
@@ -19,7 +19,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
   const imageUrl = customImages[product.image] || getProductImageForProduct(product);
 
   const lower = `${product.name} ${product.description} ${product.ingredients.join(' ')}`.toLowerCase();
-  const isSpicy = /остр|спайси|чили|паприк/i.test(lower);
+  const isSpicy = /остр|спайси|чили/i.test(lower);
   const isBaked = product.subcategory
     ? product.subcategory === 'baked'
     : /запеч|печен/i.test(lower);
@@ -58,10 +58,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
       ? 'scale-[0.7]'
       : '';
 
-  // Новые фото роллов (крупный план на белом фоне) — на всю карточку, без отступов
-  const isCloseUpPhoto = product.image.startsWith('/images/rolls/');
-  // Фото MyBox — кусочек на цветном фоне, заполняем карточку целиком
-  const isFullBleedPhoto = product.image.startsWith('/images/mybox/');
+  const isFullFrame = isFullFramePhoto(product);
 
   const handleAddToCart = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -78,13 +75,11 @@ const ProductCard = ({ product }: ProductCardProps) => {
         <img
           src={imageUrl}
           alt={product.name}
+          loading="lazy"
+          decoding="async"
           className={`w-full h-full transition-transform duration-300 group-hover:scale-105 ${
-            isFullBleedPhoto
-              ? 'object-cover'
-              : isCloseUpPhoto
-              ? 'object-contain bg-white'
-              : isContainCategory ? `object-contain ${finalPadding}` : 'object-cover'
-          } ${scaleClass}`}
+            isContainCategory && !isFullFrame ? `object-contain ${finalPadding} ${scaleClass}` : 'object-cover'
+          }`}
         />
         
         {quantity === 0 && <button
@@ -124,7 +119,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
                   <path d="M6 11c2 5 10 5 12 0" />
                   <path d="M5 15h14" />
                 </svg>
-                Темпура
+                Горячий
               </span>
             )}
           </div>

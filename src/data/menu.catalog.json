@@ -1,0 +1,5443 @@
+[
+ {
+  "id": "98",
+  "name": "Ролл Огурец",
+  "description": "Рис, Нори, Огурец, Кунжут",
+  "price": 120,
+  "weight": "115 гр",
+  "pieces": "6 шт",
+  "calories": 112,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ogurec.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ogurec.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Кунжут"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "111",
+  "name": "Ролл Такуан",
+  "description": "Рис, Нори, Маринованная редька",
+  "price": 135,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "calories": 98,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-takuan.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-takuan.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Маринованная редька"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "87",
+  "name": "Ролл Краб",
+  "description": "Рис, Нори, Имитация краба",
+  "price": 165,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "calories": 113,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-krab.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-krab.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Имитация краба"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "188",
+  "name": "Ролл Копченая курица",
+  "description": "Рис, Нори, Спайси соус, Копченая курица",
+  "price": 180,
+  "weight": "115 гр",
+  "pieces": "6 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-kopcenaa-kurica.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Спайси соус",
+   "Копченая курица"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "108",
+  "name": "Ролл Сыр",
+  "description": "Рис, Нори, Сыр Буко",
+  "price": 200,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "calories": 145,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-syr.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-syr.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "120",
+  "name": "Ролл Чука",
+  "description": "Рис, Нори, Чука салат",
+  "price": 220,
+  "weight": "115 гр",
+  "pieces": "6 шт",
+  "calories": 117,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-cuka.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-cuka.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Чука салат"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "88",
+  "name": "Ролл Красная Тобико",
+  "description": "Рис, Нори, Тобико красная",
+  "price": 240,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "calories": 105,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-krasnaa-tobiko.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-krasnaa-tobiko.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Тобико красная"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "89",
+  "name": "Ролл Креветка",
+  "description": "Рис, Нори, Креветка",
+  "price": 240,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "calories": 115,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-krevetka.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-krevetka.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Креветка"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "90",
+  "name": "Ролл Лосось",
+  "description": "Рис, Нори, Лосось",
+  "price": 240,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "calories": 115,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-losos.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-losos.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "109",
+  "name": "Ролл Сыр + Лосось",
+  "description": "Рис, Нори, Сыр Буко, Лосось",
+  "price": 280,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "calories": 152,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-syr-losos.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-syr-losos.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "97",
+  "name": "Ролл Овощной",
+  "description": "Рис, Нори, Огурец, Кунжут, Паприка, Помидор",
+  "price": 300,
+  "weight": "205 гр",
+  "pieces": "8 шт",
+  "calories": 261,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ovosnoj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ovosnoj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Кунжут",
+   "Паприка",
+   "Помидор"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "100",
+  "name": "Ролл Острые с креветкой",
+  "description": "Рис, Нори, Креветка, Спайси соус",
+  "price": 300,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "calories": 115,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ostrye-s-krevetkoj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ostrye-s-krevetkoj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Креветка",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "112",
+  "name": "Ролл Угорь",
+  "description": "Рис, Нори, Угорь, Кунжут",
+  "price": 300,
+  "weight": "115 гр",
+  "pieces": "6 шт",
+  "calories": 191,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ugor.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ugor.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Кунжут"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "186",
+  "name": "Ролл Острые с лососем",
+  "description": "Рис, Нори, Лосось, Спайси соус",
+  "price": 300,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ostrye-s-lososem.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ostrye-s-lososem.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Лосось",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "187",
+  "name": "Ролл Острые с крабом",
+  "description": "Рис, Нори, Спайси соус, Имитация краба",
+  "price": 300,
+  "weight": "110 гр",
+  "pieces": "6 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ostrye-s-krabom.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ostrye-s-krabom.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Спайси соус",
+   "Имитация краба"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "203",
+  "name": "Ролл Острые с угрем",
+  "description": "Рис, Нори, Угорь, Спайси соус",
+  "price": 300,
+  "weight": "",
+  "pieces": "6 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ostrye-s-ugrem.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ostrye-s-ugrem.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "204",
+  "name": "Ролл Шиитаке с сыром",
+  "description": "Рис, Нори, Огурец, Сыр Буко, Грибы Шиитаке",
+  "price": 330,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-siitake-s-syrom.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-siitake-s-syrom.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Сыр Буко",
+   "Грибы Шиитаке"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "91",
+  "name": "Ролл Лосось-Огурец",
+  "description": "Рис, Нори, Огурец, Лосось, Кунжут",
+  "price": 360,
+  "weight": "190 гр",
+  "pieces": "8 шт",
+  "calories": 226,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-losos-ogurec.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-losos-ogurec.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Лосось",
+   "Кунжут"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "119",
+  "name": "Ролл Чикен",
+  "description": "Рис, Нори, Огурец, Курица, Спайси соус",
+  "price": 360,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "calories": 257,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ciken.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ciken.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Курица",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "116",
+  "name": "Ролл Фреш",
+  "description": "Рис, Нори, Огурец, Сыр Буко, Лосось, Паприка",
+  "price": 370,
+  "weight": "220 гр",
+  "pieces": "8 шт",
+  "calories": 240,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-fres.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-fres.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось",
+   "Паприка"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "257",
+  "name": "Ролл Тортилья с копченой курицей",
+  "description": "Помидор, Сыр, Копченая курица, Соленые огурцы, Тортилья",
+  "price": 370,
+  "weight": "175 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-tortila-s-kopcenoj-kuricej.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-tortila-s-kopcenoj-kuricej.webp",
+  "ingredients": [
+   "Помидор",
+   "Сыр",
+   "Копченая курица",
+   "Соленые огурцы",
+   "Тортилья"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "258",
+  "name": "Ролл Тортилья с крабом",
+  "description": "Помидор, Сыр, Тортилья, салат асберг, Имитация краба",
+  "price": 370,
+  "weight": "175 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-tortila-s-krabom.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-tortila-s-krabom.webp",
+  "ingredients": [
+   "Помидор",
+   "Сыр",
+   "Тортилья",
+   "салат асберг",
+   "Имитация краба"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "82",
+  "name": "Ролл Калифорния",
+  "description": "Рис, Нори, Огурец, Масаго, Майонез, Имитация краба",
+  "price": 380,
+  "weight": "225 гр",
+  "pieces": "8 шт",
+  "calories": 256,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-kalifornia.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-kalifornia.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Майонез",
+   "Имитация краба"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "256",
+  "name": "Ролл Тортилья с лососем",
+  "description": "Лосось, Помидор, Сыр, Тортилья, салат асберг",
+  "price": 400,
+  "weight": "175 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-tortila-s-lososem.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-tortila-s-lososem.webp",
+  "ingredients": [
+   "Лосось",
+   "Помидор",
+   "Сыр",
+   "Тортилья",
+   "салат асберг"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "80",
+  "name": "Ролл За всё",
+  "description": "Рис, Нори, Тобико красная, Огурец, Курица, Спайси соус",
+  "price": 385,
+  "weight": "205 гр",
+  "pieces": "8 шт",
+  "calories": 186,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-za-vse.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-za-vse.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Тобико красная",
+   "Огурец",
+   "Курица",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "94",
+  "name": "Ролл Нежный",
+  "description": "Рис, Нори, Тобико красная, Яблоко, Сыр",
+  "price": 385,
+  "weight": "205 гр",
+  "pieces": "8 шт",
+  "calories": 196,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-neznyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-neznyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Тобико красная",
+   "Яблоко",
+   "Сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "115",
+  "name": "Ролл Филадельфия спешл",
+  "description": "Рис, Нори, Огурец, Сыр Буко, Лосось, Кунжут",
+  "price": 390,
+  "weight": "195 гр",
+  "pieces": "8 шт",
+  "calories": 245,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-filadelfia-spesl.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось",
+   "Кунжут"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "161",
+  "name": "Ролл Шиитаке с сыром (Запеченный)",
+  "description": "Рис, Нори, Сыр Буко, Грибы Шиитаке, Сыр моцарелла",
+  "price": 390,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-siitake-s-syrom-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-siitake-s-syrom-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Грибы Шиитаке",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "252",
+  "name": "Ролл Тортилья с крабом (горячие)",
+  "description": "Помидор, Сыр, Тортилья, салат асберг, Имитация краба",
+  "price": 390,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-tortila-s-krabom-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-tortila-s-krabom-goracie.webp",
+  "ingredients": [
+   "Помидор",
+   "Сыр",
+   "Тортилья",
+   "салат асберг",
+   "Имитация краба"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "253",
+  "name": "Ролл Тортилья с копченой курицей (горячие)",
+  "description": "Помидор, Сыр, Копченая курица, Соленые огурцы, Тортилья",
+  "price": 390,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-tortila-s-kopcenoj-kuricej-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-tortila-s-kopcenoj-kuricej-goracie.webp",
+  "ingredients": [
+   "Помидор",
+   "Сыр",
+   "Копченая курица",
+   "Соленые огурцы",
+   "Тортилья"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "307",
+  "name": "Ролл Снежинка",
+  "description": "Рис, Нори, Кунжут, Сыр моцарелла, Сыр, такуан",
+  "price": 390,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-roll-snezinka.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-roll-snezinka.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Кунжут",
+   "Сыр моцарелла",
+   "Сыр",
+   "такуан"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "77",
+  "name": "Ролл Гейша",
+  "description": "Рис, Нори, Тобико красная, Огурец, Сыр Буко, Лосось",
+  "price": 400,
+  "weight": "145 гр",
+  "pieces": "4 шт",
+  "calories": 219,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-gejsa.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-gejsa.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Тобико красная",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "104",
+  "name": "Ролл Овара",
+  "description": "Рис, Нори, Огурец, Масаго, Кунжут, Майонез, Жаренный лосось",
+  "price": 400,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "calories": 266,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ovara.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ovara.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Кунжут",
+   "Майонез",
+   "Жаренный лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "162",
+  "name": "Ролл Чикен (Запеченный)",
+  "description": "Рис, Нори, Курица, Спайси соус, Сыр моцарелла",
+  "price": 400,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ciken-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Курица",
+   "Спайси соус",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "255",
+  "name": "Ролл Тортилья с креветкой",
+  "description": "Креветка, Помидор, Сыр, Тортилья, салат асберг",
+  "price": 400,
+  "weight": "175 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-tortila-s-krevetkoj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-tortila-s-krevetkoj.webp",
+  "ingredients": [
+   "Креветка",
+   "Помидор",
+   "Сыр",
+   "Тортилья",
+   "салат асберг"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "156",
+  "name": "Ролл Сыр-лосось (Запеченный)",
+  "description": "Рис, Нори, Сыр Буко, Лосось, Сыр моцарелла",
+  "price": 420,
+  "weight": "",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-syr-losos-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Лосось",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "213",
+  "name": "Ролл С Копченой курицей (Горячие)",
+  "description": "Рис, Нори, Сыр Буко, Копченая курица",
+  "price": 430,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-s-kopcenoj-kuricej-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-s-kopcenoj-kuricej-goracie.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Копченая курица"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "250",
+  "name": "Ролл Овара (запеченный)",
+  "description": "Рис, Нори, Огурец, Сыр Буко, Кунжут, Жаренный лосось, Сыр",
+  "price": 430,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-ovara-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ovara-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Сыр Буко",
+   "Кунжут",
+   "Жаренный лосось",
+   "Сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "230",
+  "name": "Ролл Запеченный с беконом",
+  "description": "Рис, Нори, Сыр Буко, Бекон, Сыр моцарелла",
+  "price": 440,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-zapecennyj-s-bekonom.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-zapecennyj-s-bekonom.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Бекон",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "95",
+  "name": "Ролл Норвежский",
+  "description": "Рис, Нори, Огурец, Сыр Буко, Лосось, Стружка тунца",
+  "price": 450,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "calories": 235,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-norvezskij.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-norvezskij.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось",
+   "Стружка тунца"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "154",
+  "name": "Ролл Калифорния(Запеченный)",
+  "description": "Рис, Нори, Огурец, Масаго, Майонез, Сыр моцарелла, Имитация краба",
+  "price": 460,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-kaliforniazapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-kaliforniazapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Майонез",
+   "Сыр моцарелла",
+   "Имитация краба"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "84",
+  "name": "Ролл Калифорния с лососем",
+  "description": "Рис, Нори, Тобико красная, Лосось, Майонез",
+  "price": 470,
+  "weight": "205 гр",
+  "pieces": "8 шт",
+  "calories": 257,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-kalifornia-s-lososem.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-kalifornia-s-lososem.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Тобико красная",
+   "Лосось",
+   "Майонез"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "228",
+  "name": "Ролл Запеченный с креветкой",
+  "description": "Рис, Нори, Огурец, Креветка, Сыр Буко, Сыр моцарелла",
+  "price": 470,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-zapecennyj-s-krevetkoj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-zapecennyj-s-krevetkoj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Сыр Буко",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "251",
+  "name": "Ролл Тортилья с креветкой (горячий)",
+  "description": "Креветка, Помидор, Сыр, Тортилья, салат асберг",
+  "price": 470,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-tortila-s-krevetkoj-goracij.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-tortila-s-krevetkoj-goracij.webp",
+  "ingredients": [
+   "Креветка",
+   "Помидор",
+   "Сыр",
+   "Тортилья",
+   "салат асберг"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "254",
+  "name": "Ролл Тортилья с лососем (горячий)",
+  "description": "Лосось, Помидор, Сыр, Тортилья, салат асберг",
+  "price": 470,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-tortila-s-lososem-goracij.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-tortila-s-lososem-goracij.webp",
+  "ingredients": [
+   "Лосось",
+   "Помидор",
+   "Сыр",
+   "Тортилья",
+   "салат асберг"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "93",
+  "name": "Ролл Мексиканский",
+  "description": "Рис, Нори, Огурец, Креветка, Масаго, Спайси соус",
+  "price": 480,
+  "weight": "210 гр",
+  "pieces": "8 шт",
+  "calories": 250,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-meksikanskij.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-meksikanskij.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Масаго",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "160",
+  "name": "Ролл Филадельфия спешл (Запеченный)",
+  "description": "Рис, Нори, Огурец, Сыр Буко, Лосось, Кунжут, Сыр моцарелла",
+  "price": 480,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-filadelfia-spesl-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-filadelfia-spesl-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось",
+   "Кунжут",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "79",
+  "name": "Ролл Евразия",
+  "description": "Рис, Нори, Тобико красная, Креветка, Сыр Буко, Паприка",
+  "price": 485,
+  "weight": "215 гр",
+  "pieces": "8 шт",
+  "calories": 198,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-evrazia.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-evrazia.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Тобико красная",
+   "Креветка",
+   "Сыр Буко",
+   "Паприка"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "83",
+  "name": "Ролл Калифорния с креветкой",
+  "description": "Рис, Нори, Тобико красная, Огурец, Креветка, Майонез",
+  "price": 485,
+  "weight": "205 гр",
+  "pieces": "8 шт",
+  "calories": 221,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-kalifornia-s-krevetkoj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-kalifornia-s-krevetkoj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Тобико красная",
+   "Огурец",
+   "Креветка",
+   "Майонез"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "99",
+  "name": "Ролл Окианава",
+  "description": "Рис, Нори, Огурец, Креветка, Масаго, Сыр Буко",
+  "price": 490,
+  "weight": "200 гр",
+  "pieces": "8 шт",
+  "calories": 200,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-okinava.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-okinava.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Масаго",
+   "Сыр Буко"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "146",
+  "name": "Ролл Острый лосось (Горячие)",
+  "description": "Рис, Нори, Огурец, Лосось, Спайси соус, Паприка, Сыр",
+  "price": 490,
+  "weight": "210 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-ostryj-losos-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ostryj-losos-goracie.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Лосось",
+   "Спайси соус",
+   "Паприка",
+   "Сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "147",
+  "name": "Ролл С беконом (Горячие)",
+  "description": "Рис, Нори, Сыр Буко, Бекон, Перец",
+  "price": 490,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-s-bekonom-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-s-bekonom-goracie.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Бекон",
+   "Перец"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "231",
+  "name": "Ролл Запеченный в стружке тунца",
+  "description": "Рис, Нори, Огурец, Сыр Буко, Лосось, Стружка тунца, Спайси соус, Сыр моцарелла",
+  "price": 490,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-zapecennyj-v-struzke-tunca.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-zapecennyj-v-struzke-tunca.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось",
+   "Стружка тунца",
+   "Спайси соус",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "75",
+  "name": "Ролл Бонито",
+  "description": "Рис, Нори, Угорь, Огурец, Стружка тунца, Спайси соус",
+  "price": 500,
+  "weight": "195 гр",
+  "pieces": "8 шт",
+  "calories": 277,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-bonito.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-bonito.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Огурец",
+   "Стружка тунца",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "92",
+  "name": "Ролл Майами",
+  "description": "Рис, Нори, Угорь, Тобико красная, Сыр Буко, Яблоко",
+  "price": 500,
+  "weight": "220 гр",
+  "pieces": "8 шт",
+  "calories": 330,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-majami.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-majami.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Тобико красная",
+   "Сыр Буко",
+   "Яблоко"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "101",
+  "name": "Ролл По-русски",
+  "description": "Рис, Нори, Огурец, Паприка, Майонез, Бекон, Помидор",
+  "price": 500,
+  "weight": "235 гр",
+  "pieces": "8 шт",
+  "calories": 401,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-po-russki.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-po-russki.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Паприка",
+   "Майонез",
+   "Бекон",
+   "Помидор"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "229",
+  "name": "Ролл Вулкан запеченный",
+  "description": "Рис, Нори, Огурец, Креветка, Сыр Буко, Кунжут, Сыр моцарелла",
+  "price": 500,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-vulkan-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-vulkan-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Сыр Буко",
+   "Кунжут",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "366",
+  "name": "Онигири с копченой курицей",
+  "description": "Рис, Нори, Огурец, Масаго, Сыр Буко, Соус унаги, Копченая курица, жареный лук",
+  "price": 430,
+  "weight": "250 гр",
+  "pieces": "2 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-onigiri-s-kopcenoj-kuricej.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-onigiri-s-kopcenoj-kuricej.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Сыр Буко",
+   "Соус унаги",
+   "Копченая курица",
+   "жареный лук"
+  ],
+  "allergens": [],
+  "oldPrice": 500
+ },
+ {
+  "id": "368",
+  "name": "Онигири с беконом",
+  "description": "Рис, Нори, Огурец, Масаго, Сыр Буко, Бекон, Соус унаги, жареный лук",
+  "price": 450,
+  "weight": "250 гр",
+  "pieces": "2 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-onigiri-s-bekonom.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-onigiri-s-bekonom.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Сыр Буко",
+   "Бекон",
+   "Соус унаги",
+   "жареный лук"
+  ],
+  "allergens": [],
+  "oldPrice": 500
+ },
+ {
+  "id": "148",
+  "name": "Ролл Лосось с сыром (Горячие)",
+  "description": "Рис, Нори, Огурец, Лосось, Паприка, Сыр",
+  "price": 540,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-losos-s-syrom-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-losos-s-syrom-goracie.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Лосось",
+   "Паприка",
+   "Сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "155",
+  "name": "Ролл Окианава (Запеченный)",
+  "description": "Рис, Нори, Огурец, Креветка, Масаго, Сыр Буко, Сыр моцарелла",
+  "price": 540,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-okinava-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-okinava-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Масаго",
+   "Сыр Буко",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "227",
+  "name": "Ролл Мексиканский запеченный",
+  "description": "Нори, Огурец, Креветка, Масаго, Спайси соус, Сыр моцарелла",
+  "price": 540,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-meksikanskij-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-meksikanskij-zapecennyj.webp",
+  "ingredients": [
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Масаго",
+   "Спайси соус",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "85",
+  "name": "Ролл Калифорния с угрем",
+  "description": "Рис, Нори, Угорь, Тобико красная, Огурец, Майонез",
+  "price": 550,
+  "weight": "205 гр",
+  "pieces": "8 шт",
+  "calories": 267,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-kalifornia-s-ugrem.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-kalifornia-s-ugrem.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Тобико красная",
+   "Огурец",
+   "Майонез"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "145",
+  "name": "Ролл Нептун (Горячие)",
+  "description": "Рис, Нори, Угорь, Огурец, Креветка, Паприка, Сыр",
+  "price": 550,
+  "weight": "250 гр",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-neptun-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-neptun-goracie.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Огурец",
+   "Креветка",
+   "Паприка",
+   "Сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "149",
+  "name": "Ролл С угрем (Горячие)",
+  "description": "Рис, Нори, Угорь, Огурец, Паприка, Сыр, Соус унаги",
+  "price": 550,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-s-ugrem-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-s-ugrem-goracie.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Огурец",
+   "Паприка",
+   "Сыр",
+   "Соус унаги"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "150",
+  "name": "Ролл С креветкой (Горячие)",
+  "description": "Рис, Нори, Огурец, Креветка, Паприка, Сыр",
+  "price": 550,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-s-krevetkoj-goracie.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-s-krevetkoj-goracie.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Паприка",
+   "Сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "367",
+  "name": "Онигири с лососем",
+  "description": "Нори, Огурец, Масаго, Сыр Буко, Лосось, Соус унаги, жареный лук",
+  "price": 500,
+  "weight": "250 гр",
+  "pieces": "2 шт",
+  "category": "rolls",
+  "subcategory": "tempura",
+  "image": "/images/menu/rolls/rolly-onigiri-s-lososem.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-onigiri-s-lososem.webp",
+  "ingredients": [
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Сыр Буко",
+   "Лосось",
+   "Соус унаги",
+   "жареный лук"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "117",
+  "name": "Ролл Чиз лосось",
+  "description": "Рис, Нори, Сыр Буко, Лосось",
+  "price": 570,
+  "weight": "220 гр",
+  "pieces": "8 шт",
+  "calories": 303,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ciz-losos.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ciz-losos.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "157",
+  "name": "Ролл Сливочный (Запеченный)",
+  "description": "Рис, Нори, Огурец, Масаго, Сыр Буко, Лосось, Спайси соус, Сыр моцарелла",
+  "price": 550,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-slivocnyj-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-slivocnyj-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Сыр Буко",
+   "Лосось",
+   "Спайси соус",
+   "Сыр моцарелла"
+  ],
+  "allergens": [],
+  "oldPrice": 580
+ },
+ {
+  "id": "114",
+  "name": "Ролл Филадельфия с угрем",
+  "description": "Рис, Нори, Угорь, Огурец, Сыр Буко, Кунжут",
+  "price": 590,
+  "weight": "195 гр",
+  "pieces": "8 шт",
+  "calories": 253,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-filadelfia-s-ugrem.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-filadelfia-s-ugrem.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Огурец",
+   "Сыр Буко",
+   "Кунжут"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "125",
+  "name": "Ролл Ямайка",
+  "description": "Рис, Нори, Огурец, Масаго, Сыр Буко, Лосось",
+  "price": 590,
+  "weight": "220 гр",
+  "pieces": "8 шт",
+  "calories": 248,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-amajka.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-amajka.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Сыр Буко",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "153",
+  "name": "Ролл Rock-n-Roll (запеченный)",
+  "description": "Рис, Угорь, Тобико красная, Огурец, Лосось, Сыр моцарелла, Сыр",
+  "price": 590,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-rock-n-roll-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-rock-n-roll-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Угорь",
+   "Тобико красная",
+   "Огурец",
+   "Лосось",
+   "Сыр моцарелла",
+   "Сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "74",
+  "name": "Ролл Атлантический",
+  "description": "Рис, Нори, Угорь, Масаго, Сыр Буко, Лосось, Кунжут",
+  "price": 600,
+  "weight": "210 гр",
+  "pieces": "8 шт",
+  "calories": 310,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-atlanticeskij.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-atlanticeskij.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Масаго",
+   "Сыр Буко",
+   "Лосось",
+   "Кунжут"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "105",
+  "name": "Ролл Люкс",
+  "description": "Рис, Нори, Огурец, Лосось, Лосось спайси",
+  "price": 600,
+  "weight": "220 гр",
+  "pieces": "8 шт",
+  "calories": 338,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-luks.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-luks.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Лосось",
+   "Лосось спайси"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "106",
+  "name": "Ролл Самурай",
+  "description": "Рис, Нори, Огурец, Сыр Буко, Лосось",
+  "price": 600,
+  "weight": "215 гр",
+  "pieces": "8 шт",
+  "calories": 289,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-samuraj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-samuraj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "159",
+  "name": "Ролл Филадельфия с угрем (Запеченный)",
+  "description": "Рис, Нори, Угорь, Огурец, Сыр Буко, Кунжут, Сыр моцарелла",
+  "price": 600,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-filadelfia-s-ugrem-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-filadelfia-s-ugrem-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Огурец",
+   "Сыр Буко",
+   "Кунжут",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "163",
+  "name": "Ролл Ямайка (Запеченный)",
+  "description": "Рис, Нори, Огурец, Масаго, Сыр Буко, Лосось, Сыр моцарелла",
+  "price": 600,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-amajka-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-amajka-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Масаго",
+   "Сыр Буко",
+   "Лосось",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "131",
+  "name": "Ролл Филадельфия с креветкой",
+  "description": "Рис, Нори, Огурец, Креветка, Сыр Буко, Лосось",
+  "price": 690,
+  "weight": "230 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-filadelfia-s-krevetkoj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-filadelfia-s-krevetkoj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Сыр Буко",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "118",
+  "name": "Ролл Чиз угорь",
+  "description": "Рис, Нори, Угорь, Сыр Буко, Кунжут",
+  "price": 700,
+  "weight": "225 гр",
+  "pieces": "8 шт",
+  "calories": 341,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-ciz-ugor.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-ciz-ugor.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Сыр Буко",
+   "Кунжут"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "158",
+  "name": "Ролл Филадельфия с креветкой (Запеченный)",
+  "description": "Рис, Нори, Огурец, Креветка, Сыр Буко, Лосось, Кунжут, Сыр моцарелла",
+  "price": 720,
+  "weight": "250 гр",
+  "pieces": "8 шт",
+  "category": "rolls",
+  "subcategory": "baked",
+  "image": "/images/menu/rolls/rolly-filadelfia-s-krevetkoj-zapecennyj.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-filadelfia-s-krevetkoj-zapecennyj.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Огурец",
+   "Креветка",
+   "Сыр Буко",
+   "Лосось",
+   "Кунжут",
+   "Сыр моцарелла"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "78",
+  "name": "Ролл Дракон",
+  "description": "Рис, Нори, Угорь, Огурец, Сыр Буко, Лосось, Кунжут",
+  "price": 750,
+  "weight": "240 гр",
+  "pieces": "8 шт",
+  "calories": 266,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-drakon.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-drakon.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось",
+   "Кунжут"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "113",
+  "name": "Ролл Филадельфия",
+  "description": "Рис, Угорь, Огурец, Сыр Буко, Лосось",
+  "price": 750,
+  "weight": "230 гр",
+  "pieces": "8 шт",
+  "calories": 339,
+  "category": "rolls",
+  "subcategory": "classic",
+  "image": "/images/menu/rolls/rolly-filadelfia.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-filadelfia.webp",
+  "ingredients": [
+   "Рис",
+   "Угорь",
+   "Огурец",
+   "Сыр Буко",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "46",
+  "name": "Сет №1",
+  "description": "Ролл Краб - 3, Ролл Лосось - 3, Ролл Огурец - 3, Суши Лосось - 1, Суши Угорь - 1, ролл Копченая курица - 3",
+  "price": 490,
+  "weight": "287 гр",
+  "pieces": "14 шт",
+  "calories": 359,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no1.webp",
+  "detailImage": "/images/menu/sets/big/sety-no1.webp",
+  "ingredients": [
+   "Ролл Краб - 3",
+   "Ролл Лосось - 3",
+   "Ролл Огурец - 3",
+   "Суши Лосось - 1",
+   "Суши Угорь - 1",
+   "ролл Копченая курица - 3"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Краб",
+    "pieces": "3 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   },
+   {
+    "name": "Ролл Лосось",
+    "pieces": "3 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Огурец",
+    "pieces": "3 шт",
+    "image": "/images/menu/rolls/rolly-ogurec.webp",
+    "productId": "98"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Суши Угорь",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-ugor.webp",
+    "productId": "39"
+   },
+   {
+    "name": "Ролл Копченая курица",
+    "pieces": "3 шт",
+    "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+    "productId": "188"
+   }
+  ]
+ },
+ {
+  "id": "66",
+  "name": "Сет №6",
+  "description": "Овощной - 6, Ролл Чука - 6, Ролл Такуан - 6, Ролл Огурец - 6",
+  "price": 550,
+  "weight": "545 гр",
+  "pieces": "24 шт",
+  "calories": 508,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no6.webp",
+  "detailImage": "/images/menu/sets/big/sety-no6.webp",
+  "ingredients": [
+   "Овощной - 6",
+   "Ролл Чука - 6",
+   "Ролл Такуан - 6",
+   "Ролл Огурец - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Овощной",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ovosnoj.webp",
+    "productId": "97"
+   },
+   {
+    "name": "Ролл Чука",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-cuka.webp",
+    "productId": "120"
+   },
+   {
+    "name": "Ролл Такуан",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-takuan.webp",
+    "productId": "111"
+   },
+   {
+    "name": "Ролл Огурец",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ogurec.webp",
+    "productId": "98"
+   }
+  ]
+ },
+ {
+  "id": "64",
+  "name": "Сет №4",
+  "description": "Ролл Лосось - 6, Ролл Огурец - 6, Ролл Краб - 6, Угорь - 6",
+  "price": 590,
+  "weight": "450 гр",
+  "pieces": "24 шт",
+  "calories": 628,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no4.webp",
+  "detailImage": "/images/menu/sets/big/sety-no4.webp",
+  "ingredients": [
+   "Ролл Лосось - 6",
+   "Ролл Огурец - 6",
+   "Ролл Краб - 6",
+   "Угорь - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Огурец",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ogurec.webp",
+    "productId": "98"
+   },
+   {
+    "name": "Ролл Краб",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   },
+   {
+    "name": "Ролл Угорь",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ugor.webp",
+    "productId": "112"
+   }
+  ]
+ },
+ {
+  "id": "68",
+  "name": "Сет №8",
+  "description": "Суши Лосось - 1, Суши Угорь - 1, Суши Креветка - 1, Суши Чука - 1, Ролл Калифорния - 8",
+  "price": 590,
+  "weight": "341 гр",
+  "pieces": "12 шт",
+  "calories": 428,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no8.webp",
+  "detailImage": "/images/menu/sets/big/sety-no8.webp",
+  "ingredients": [
+   "Суши Лосось - 1",
+   "Суши Угорь - 1",
+   "Суши Креветка - 1",
+   "Суши Чука - 1",
+   "Ролл Калифорния - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Суши Лосось",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Суши Угорь",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-ugor.webp",
+    "productId": "39"
+   },
+   {
+    "name": "Суши Креветка",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-krevetka.webp",
+    "productId": "36"
+   },
+   {
+    "name": "Суши Чука",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-cuka.webp",
+    "productId": "40"
+   },
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   }
+  ]
+ },
+ {
+  "id": "63",
+  "name": "Сет №3",
+  "description": "Ролл Креветка - 6, Суши Спайси Краб - 2, Ролл Филадельфия спешл - 8",
+  "price": 600,
+  "weight": "375 гр",
+  "pieces": "16 шт",
+  "calories": 453,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no3.webp",
+  "detailImage": "/images/menu/sets/big/sety-no3.webp",
+  "ingredients": [
+   "Ролл Креветка - 6",
+   "Суши Спайси Краб - 2",
+   "Ролл Филадельфия спешл - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Креветка",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krevetka.webp",
+    "productId": "89"
+   },
+   {
+    "name": "Суши Спайси Краб",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-spajsi-krab.webp",
+    "productId": "191"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   }
+  ]
+ },
+ {
+  "id": "294",
+  "name": "Сет Легкий",
+  "description": "ролл лосось запеченный1/2 - 3, ролл креветка запеченный 1/2 - 3, ролл краб запеченный 1/2 - 3, суши с курицей запеченная - 2, Ролл с курицей запеченный классический (острый) - 3",
+  "price": 600,
+  "weight": "390 гр",
+  "pieces": "14 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-lubimka-lajt.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-lubimka-lajt.webp",
+  "ingredients": [
+   "ролл лосось запеченный1/2 - 3",
+   "ролл креветка запеченный 1/2 - 3",
+   "ролл краб запеченный 1/2 - 3",
+   "суши с курицей запеченная - 2",
+   "Ролл с курицей запеченный классический (острый) - 3"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл лосось запеченный",
+    "pieces": "3 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл креветка запеченный",
+    "pieces": "3 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-krevetkoj.webp"
+   },
+   {
+    "name": "Ролл краб запеченный",
+    "pieces": "3 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-bekonom.webp"
+   },
+   {
+    "name": "Суши с курицей запеченная",
+    "pieces": "2 шт",
+    "image": "/images/menu/sets/chast/susi-zapecennaa.webp"
+   },
+   {
+    "name": "Ролл с курицей запеченный классический (острый)",
+    "pieces": "3 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   }
+  ]
+ },
+ {
+  "id": "297",
+  "name": "Сет 1+1",
+  "description": "ролл калифорния 1/2 - 4, филадельфия спешл 1/2 - 4, Ролл лосось огурец 1/2 - 8",
+  "price": 600,
+  "weight": "405 гр",
+  "pieces": "16 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-11.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-11.webp",
+  "ingredients": [
+   "ролл калифорния 1/2 - 4",
+   "филадельфия спешл 1/2 - 4",
+   "Ролл лосось огурец 1/2 - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   },
+   {
+    "name": "Ролл Лосось-Огурец",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos-ogurec.webp",
+    "productId": "91"
+   }
+  ]
+ },
+ {
+  "id": "67",
+  "name": "Сет №7",
+  "description": "Ролл Лосось - 6, Ролл Лосось-Огурец - 8, Суши Лосось - 2",
+  "price": 670,
+  "weight": "364 гр",
+  "pieces": "16 шт",
+  "calories": 489,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no7.webp",
+  "detailImage": "/images/menu/sets/big/sety-no7.webp",
+  "ingredients": [
+   "Ролл Лосось - 6",
+   "Ролл Лосось-Огурец - 8",
+   "Суши Лосось - 2"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Лосось-Огурец",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos-ogurec.webp",
+    "productId": "91"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   }
+  ]
+ },
+ {
+  "id": "57",
+  "name": "Сет №2",
+  "description": "Ролл Калифорния - 4, Ролл Филадельфия спешл - 4, Ролл Лосось-Огурец - 4, Суши Спайси Краб - 1, Суши Чука - 1, Ролл За всё - 4",
+  "price": 740,
+  "weight": "370 гр",
+  "pieces": "18 шт",
+  "calories": 454,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no2.webp",
+  "detailImage": "/images/menu/sets/big/sety-no2.webp",
+  "ingredients": [
+   "Ролл Калифорния - 4",
+   "Ролл Филадельфия спешл - 4",
+   "Ролл Лосось-Огурец - 4",
+   "Суши Спайси Краб - 1",
+   "Суши Чука - 1",
+   "Ролл За всё - 4"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   },
+   {
+    "name": "Ролл Лосось-Огурец",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-losos-ogurec.webp",
+    "productId": "91"
+   },
+   {
+    "name": "Суши Спайси Краб",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-spajsi-krab.webp",
+    "productId": "191"
+   },
+   {
+    "name": "Суши Чука",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-cuka.webp",
+    "productId": "40"
+   },
+   {
+    "name": "Ролл За всё",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-za-vse.webp",
+    "productId": "80"
+   }
+  ]
+ },
+ {
+  "id": "69",
+  "name": "Сет №9",
+  "description": "Суши Лосось - 1, Суши Угорь - 1, Суши Икура - 1, Суши Чука - 1, Суши Креветка - 1, Суши Спайси Краб - 1, Суши Спайси Креветка - 1, Суши Сырный лосось - 1, Суши Сырная креветка - 1",
+  "price": 830,
+  "weight": "308 гр",
+  "pieces": "9 шт",
+  "calories": 423,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no9.webp",
+  "detailImage": "/images/menu/sets/big/sety-no9.webp",
+  "ingredients": [
+   "Суши Лосось - 1",
+   "Суши Угорь - 1",
+   "Суши Икура - 1",
+   "Суши Чука - 1",
+   "Суши Креветка - 1",
+   "Суши Спайси Краб - 1",
+   "Суши Спайси Креветка - 1",
+   "Суши Сырный лосось - 1",
+   "Суши Сырная креветка - 1"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Суши Лосось",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Суши Угорь",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-ugor.webp",
+    "productId": "39"
+   },
+   {
+    "name": "Суши Икура",
+    "pieces": "1 шт",
+    "image": "/images/menu/sets/chast/susi-ikura.webp"
+   },
+   {
+    "name": "Суши Чука",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-cuka.webp",
+    "productId": "40"
+   },
+   {
+    "name": "Суши Креветка",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-krevetka.webp",
+    "productId": "36"
+   },
+   {
+    "name": "Суши Спайси Краб",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-spajsi-krab.webp",
+    "productId": "191"
+   },
+   {
+    "name": "Суши Спайси Креветка",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-spajsi-krevetka.webp",
+    "productId": "192"
+   },
+   {
+    "name": "Суши Сырный лосось",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-syrnyj-losos.webp",
+    "productId": "190"
+   },
+   {
+    "name": "Суши Сырная креветка",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-syrnaa-krevetka.webp",
+    "productId": "193"
+   }
+  ]
+ },
+ {
+  "id": "47",
+  "name": "Сет №10",
+  "description": "Острые с лососем - 6, Острые с крабом - 6, Острые с креветкой - 6, Суши Лосось - 1, Краб - 1, Суши Креветка - 1",
+  "price": 840,
+  "weight": "435 гр",
+  "pieces": "21 шт",
+  "calories": 1200,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no10.webp",
+  "detailImage": "/images/menu/sets/big/sety-no10.webp",
+  "ingredients": [
+   "Острые с лососем - 6",
+   "Острые с крабом - 6",
+   "Острые с креветкой - 6",
+   "Суши Лосось - 1",
+   "Краб - 1",
+   "Суши Креветка - 1"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Острые с лососем",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ostrye-s-lososem.webp",
+    "productId": "186"
+   },
+   {
+    "name": "Ролл Острые с крабом",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ostrye-s-krabom.webp",
+    "productId": "187"
+   },
+   {
+    "name": "Ролл Острые с креветкой",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ostrye-s-krevetkoj.webp",
+    "productId": "100"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Ролл Краб",
+    "pieces": "1 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   },
+   {
+    "name": "Суши Креветка",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-krevetka.webp",
+    "productId": "36"
+   }
+  ]
+ },
+ {
+  "id": "196",
+  "name": "Сет Классика",
+  "description": "Ролл Краб - 6, Ролл Огурец - 6, Ролл Лосось - 6, Ролл Такуан - 6, Ролл Чука - 6, Ролл Копченая курица - 6",
+  "price": 840,
+  "weight": "660 гр",
+  "pieces": "36 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-klassika.webp",
+  "detailImage": "/images/menu/sets/big/sety-klassika.webp",
+  "ingredients": [
+   "Ролл Краб - 6",
+   "Ролл Огурец - 6",
+   "Ролл Лосось - 6",
+   "Ролл Такуан - 6",
+   "Ролл Чука - 6",
+   "Ролл Копченая курица - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Краб",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   },
+   {
+    "name": "Ролл Огурец",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ogurec.webp",
+    "productId": "98"
+   },
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Такуан",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-takuan.webp",
+    "productId": "111"
+   },
+   {
+    "name": "Ролл Чука",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-cuka.webp",
+    "productId": "120"
+   },
+   {
+    "name": "Ролл Копченая курица",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+    "productId": "188"
+   }
+  ]
+ },
+ {
+  "id": "288",
+  "name": "Сет Краш",
+  "description": "Ямайка - 8, Угорь - 6",
+  "price": 850,
+  "weight": "340 гр",
+  "pieces": "14 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-kras.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-kras.webp",
+  "ingredients": [
+   "Ямайка - 8",
+   "Угорь - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Ямайка",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-amajka.webp",
+    "productId": "125"
+   },
+   {
+    "name": "Ролл Угорь",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ugor.webp",
+    "productId": "112"
+   }
+  ]
+ },
+ {
+  "id": "50",
+  "name": "Сет №13",
+  "description": "Ролл Красная Тобико - 6, Ролл Лосось - 6, Ролл Копченая курица - 6, Ролл Филадельфия спешл - 8, Ролл Краб - 6",
+  "price": 880,
+  "weight": "625 гр",
+  "pieces": "32 шт",
+  "calories": 749,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no13.webp",
+  "detailImage": "/images/menu/sets/big/sety-no13.webp",
+  "ingredients": [
+   "Ролл Красная Тобико - 6",
+   "Ролл Лосось - 6",
+   "Ролл Копченая курица - 6",
+   "Ролл Филадельфия спешл - 8",
+   "Ролл Краб - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Красная Тобико",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krasnaa-tobiko.webp",
+    "productId": "88"
+   },
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Копченая курица",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+    "productId": "188"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   },
+   {
+    "name": "Ролл Краб",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   }
+  ]
+ },
+ {
+  "id": "49",
+  "name": "Сет №12",
+  "description": "Чиз угорь - 4, Чиз лосось - 4, Суши Лосось - 1, Суши Угорь - 1, Суши Сырная креветка - 1",
+  "price": 900,
+  "weight": "319 гр",
+  "pieces": "11 шт",
+  "calories": 463,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no12.webp",
+  "detailImage": "/images/menu/sets/big/sety-no12.webp",
+  "ingredients": [
+   "Чиз угорь - 4",
+   "Чиз лосось - 4",
+   "Суши Лосось - 1",
+   "Суши Угорь - 1",
+   "Суши Сырная креветка - 1"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Чиз угорь",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-ciz-ugor.webp",
+    "productId": "118"
+   },
+   {
+    "name": "Ролл Чиз лосось",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-ciz-losos.webp",
+    "productId": "117"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Суши Угорь",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-ugor.webp",
+    "productId": "39"
+   },
+   {
+    "name": "Суши Сырная креветка",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-syrnaa-krevetka.webp",
+    "productId": "193"
+   }
+  ]
+ },
+ {
+  "id": "319",
+  "name": "Сет Похрустим",
+  "description": "Наггетсы (1 порция), Картофель по деревенски (1 порция), Куриные крылья (1 порция), Куриные крылышки (1 порция)",
+  "price": 900,
+  "weight": "",
+  "category": "snacks",
+  "image": "/images/menu/sets/sety-set-pohrustim.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-pohrustim.webp",
+  "ingredients": [
+   "Наггетсы (1 порция)",
+   "Картофель по деревенски (1 порция)",
+   "Куриные крылья (1 порция)",
+   "Куриные крылышки (1 порция)"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Наггетсы в хрустящей панировке",
+    "pieces": "1 шт",
+    "image": "/images/goods/Good169-a08b0b7d6d-1.jpg",
+    "productId": "169"
+   },
+   {
+    "name": "Картофель по деревенски",
+    "pieces": "1 шт",
+    "image": "/images/goods/Good267-6d9ff3fe40-1.jpg",
+    "productId": "267"
+   },
+   {
+    "name": "Крылья (в меру острые)",
+    "pieces": "1 шт",
+    "image": "/images/goods/Good274-adce69ab5b-1.jpg",
+    "productId": "274"
+   },
+   {
+    "name": "Куриные крылышки (1 порция)",
+    "pieces": "1 шт",
+    "image": "/images/goods/Good274-adce69ab5b-1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "128",
+  "name": "Сет Мини",
+  "description": "Ямайка (Запеченный) - 8, Суши Лосось - 1, Краб - 1, Суши Креветка - 1",
+  "price": 930,
+  "weight": "400 гр",
+  "pieces": "11 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-mini.webp",
+  "detailImage": "/images/menu/sets/big/sety-mini.webp",
+  "ingredients": [
+   "Ямайка (Запеченный) - 8",
+   "Суши Лосось - 1",
+   "Краб - 1",
+   "Суши Креветка - 1"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Ямайка (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-amajka-zapecennyj.webp",
+    "productId": "163"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Ролл Краб",
+    "pieces": "1 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   },
+   {
+    "name": "Суши Креветка",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-krevetka.webp",
+    "productId": "36"
+   }
+  ]
+ },
+ {
+  "id": "52",
+  "name": "Сет №15",
+  "description": "Ролл Лосось-Огурец - 4, Ролл Калифорния - 8, Ролл Лосось - 6, Суши Угорь - 1, Суши Лосось - 2, Ролл Филадельфия спешл - 4",
+  "price": 950,
+  "weight": "604 гр",
+  "pieces": "25 шт",
+  "calories": 792,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no15.webp",
+  "detailImage": "/images/menu/sets/big/sety-no15.webp",
+  "ingredients": [
+   "Ролл Лосось-Огурец - 4",
+   "Ролл Калифорния - 8",
+   "Ролл Лосось - 6",
+   "Суши Угорь - 1",
+   "Суши Лосось - 2",
+   "Ролл Филадельфия спешл - 4"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Лосось-Огурец",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-losos-ogurec.webp",
+    "productId": "91"
+   },
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Суши Угорь",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-ugor.webp",
+    "productId": "39"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   }
+  ]
+ },
+ {
+  "id": "164",
+  "name": "Сет Жар",
+  "description": "Ролл Лосось с сыром (Горячие) - 8, Ролл Филадельфия спешл - 8, С курицей (Горячие) - 8",
+  "price": 1180,
+  "weight": "700 гр",
+  "pieces": "24 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-zara.webp",
+  "detailImage": "/images/menu/sets/big/sety-zara.webp",
+  "ingredients": [
+   "Ролл Лосось с сыром (Горячие) - 8",
+   "Ролл Филадельфия спешл - 8",
+   "С курицей (Горячие) - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Лосось с сыром (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos-s-syrom-goracie.webp",
+    "productId": "148"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   },
+   {
+    "name": "Ролл С Копченой курицей (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "213"
+   }
+  ]
+ },
+ {
+  "id": "44",
+  "name": "Сет Запеченный",
+  "description": "Сливочный (Запеченный) - 8, Ролл Калифорния(Запеченный) - 8, Суши Лосось - 2",
+  "price": 1080,
+  "weight": "700 гр",
+  "pieces": "18 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-zapecennyj.webp",
+  "detailImage": "/images/menu/sets/big/sety-zapecennyj.webp",
+  "ingredients": [
+   "Сливочный (Запеченный) - 8",
+   "Ролл Калифорния(Запеченный) - 8",
+   "Суши Лосось - 2"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Сливочный (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-slivocnyj-zapecennyj.webp",
+    "productId": "157"
+   },
+   {
+    "name": "Ролл Калифорния(Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kaliforniazapecennyj.webp",
+    "productId": "154"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   }
+  ]
+ },
+ {
+  "id": "211",
+  "name": "Сет Любимка",
+  "description": "Ролл лосось запеченный классический - 6, Ролл краб запеченный классический - 6, Ролл с курицей запеченный классический (острый) - 6, Ролл креветка запеченный классический - 6, Суши Креветка (запеченная) - 2, Суши краб (запеченный) - 2",
+  "price": 1090,
+  "weight": "650 гр",
+  "pieces": "28 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety--lubimka.webp",
+  "detailImage": "/images/menu/sets/big/sety--lubimka.webp",
+  "ingredients": [
+   "Ролл лосось запеченный классический - 6",
+   "Ролл краб запеченный классический - 6",
+   "Ролл с курицей запеченный классический (острый) - 6",
+   "Ролл креветка запеченный классический - 6",
+   "Суши Креветка (запеченная) - 2",
+   "Суши краб (запеченный) - 2"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл лосось запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл краб запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-bekonom.webp"
+   },
+   {
+    "name": "Ролл с курицей запеченный классический (острый)",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл креветка запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-krevetkoj.webp"
+   },
+   {
+    "name": "Суши Креветка (запеченная)",
+    "pieces": "2 шт",
+    "image": "/images/menu/sets/chast/susi-zapecennaa.webp"
+   },
+   {
+    "name": "Суши краб (запеченный)",
+    "pieces": "2 шт",
+    "image": "/images/menu/sets/chast/susi-zapecennaa.webp"
+   }
+  ]
+ },
+ {
+  "id": "296",
+  "name": "Сет 3+3",
+  "description": "С курицей (Горячие) - 8, Креветка (Запеченный) - 8, Ямайка - 8",
+  "price": 1190,
+  "weight": "720 гр",
+  "pieces": "24 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-trio.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-trio.webp",
+  "ingredients": [
+   "С курицей (Горячие) - 8",
+   "Креветка (Запеченный) - 8",
+   "Ямайка - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл С Копченой курицей (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "213"
+   },
+   {
+    "name": "Креветка (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-krevetkoj.webp"
+   },
+   {
+    "name": "Ролл Ямайка",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-amajka.webp",
+    "productId": "125"
+   }
+  ]
+ },
+ {
+  "id": "221",
+  "name": "Сет Комбо",
+  "description": "Наггетсы - 10, Сырные палочки - 7, С Копченой курицей (Горячие) - 8, Сыр Лосось (Запеченный) - 8",
+  "price": 1250,
+  "weight": "1000 гр",
+  "pieces": "33 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-kombo.webp",
+  "detailImage": "/images/menu/sets/big/sety-kombo.webp",
+  "ingredients": [
+   "Наггетсы - 10",
+   "Сырные палочки - 7",
+   "С Копченой курицей (Горячие) - 8",
+   "Сыр Лосось (Запеченный) - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Наггетсы в хрустящей панировке",
+    "pieces": "10 шт",
+    "image": "/images/goods/Good169-a08b0b7d6d-1.jpg",
+    "productId": "169"
+   },
+   {
+    "name": "Сырные палочки",
+    "pieces": "7 шт",
+    "image": "/images/goods/Good346-86e1ed7672-1.jpg",
+    "productId": "346"
+   },
+   {
+    "name": "Ролл С Копченой курицей (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "213"
+   },
+   {
+    "name": "Ролл Сыр-лосось (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp",
+    "productId": "156"
+   }
+  ]
+ },
+ {
+  "id": "54",
+  "name": "Сет №17",
+  "description": "Ролл Лосось - 6, Окианава - 8, Ролл Огурец - 6, Ролл Красная Тобико - 6, Ролл Атлантический - 8",
+  "price": 1265,
+  "weight": "775 гр",
+  "pieces": "34 шт",
+  "calories": 895,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no17.webp",
+  "detailImage": "/images/menu/sets/big/sety-no17.webp",
+  "ingredients": [
+   "Ролл Лосось - 6",
+   "Окианава - 8",
+   "Ролл Огурец - 6",
+   "Ролл Красная Тобико - 6",
+   "Ролл Атлантический - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Окианава",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-okinava.webp",
+    "productId": "99"
+   },
+   {
+    "name": "Ролл Огурец",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ogurec.webp",
+    "productId": "98"
+   },
+   {
+    "name": "Ролл Красная Тобико",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krasnaa-tobiko.webp",
+    "productId": "88"
+   },
+   {
+    "name": "Ролл Атлантический",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-atlanticeskij.webp",
+    "productId": "74"
+   }
+  ]
+ },
+ {
+  "id": "129",
+  "name": "Сет Чемпион",
+  "description": "Сливочный (Запеченный) - 8, Ролл Окианава (Запеченный) - 8, Ролл Мексиканский - 8, Суши Спайси Краб - 2",
+  "price": 1350,
+  "weight": "780 гр",
+  "pieces": "26 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-favorit.webp",
+  "detailImage": "/images/menu/sets/big/sety-favorit.webp",
+  "ingredients": [
+   "Сливочный (Запеченный) - 8",
+   "Ролл Окианава (Запеченный) - 8",
+   "Ролл Мексиканский - 8",
+   "Суши Спайси Краб - 2"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Сливочный (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-slivocnyj-zapecennyj.webp",
+    "productId": "157"
+   },
+   {
+    "name": "Ролл Окианава (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-okinava-zapecennyj.webp",
+    "productId": "155"
+   },
+   {
+    "name": "Ролл Мексиканский",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-meksikanskij.webp",
+    "productId": "93"
+   },
+   {
+    "name": "Суши Спайси Краб",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-spajsi-krab.webp",
+    "productId": "191"
+   }
+  ]
+ },
+ {
+  "id": "56",
+  "name": "Сет №19",
+  "description": "Ролл Калифорния - 8, Ролл Калифорния с креветкой - 8, Ролл Калифорния с лососем - 8, Ролл Калифорния с угрем - 8",
+  "price": 1380,
+  "weight": "820 гр",
+  "pieces": "32 шт",
+  "calories": 1001,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no19.webp",
+  "detailImage": "/images/menu/sets/big/sety-no19.webp",
+  "ingredients": [
+   "Ролл Калифорния - 8",
+   "Ролл Калифорния с креветкой - 8",
+   "Ролл Калифорния с лососем - 8",
+   "Ролл Калифорния с угрем - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Калифорния с креветкой",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia-s-krevetkoj.webp",
+    "productId": "83"
+   },
+   {
+    "name": "Ролл Калифорния с лососем",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia-s-lososem.webp",
+    "productId": "84"
+   },
+   {
+    "name": "Ролл Калифорния с угрем",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia-s-ugrem.webp",
+    "productId": "85"
+   }
+  ]
+ },
+ {
+  "id": "55",
+  "name": "Сет №18",
+  "description": "Шиитаки с сыром - 8, Суши Сырный лосось - 2, Чиз лосось - 8, Самурай - 8",
+  "price": 1400,
+  "weight": "730 гр",
+  "pieces": "26 шт",
+  "calories": 970,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no18.webp",
+  "detailImage": "/images/menu/sets/big/sety-no18.webp",
+  "ingredients": [
+   "Шиитаки с сыром - 8",
+   "Суши Сырный лосось - 2",
+   "Чиз лосось - 8",
+   "Самурай - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Шиитаке с сыром",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-siitake-s-syrom.webp",
+    "productId": "204"
+   },
+   {
+    "name": "Суши Сырный лосось",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-syrnyj-losos.webp",
+    "productId": "190"
+   },
+   {
+    "name": "Ролл Чиз лосось",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciz-losos.webp",
+    "productId": "117"
+   },
+   {
+    "name": "Ролл Самурай",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-samuraj.webp",
+    "productId": "106"
+   }
+  ]
+ },
+ {
+  "id": "284",
+  "name": "Сет Япония",
+  "description": "Ролл Калифорния(Запеченный) - 8, Ролл лосось запеченный классический - 6, Ролл За всё - 8, Ролл Лосось - 8, Ролл Копченая курица - 6",
+  "price": 1500,
+  "weight": "940 гр",
+  "pieces": "36 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-apona-mama.webp",
+  "detailImage": "/images/menu/sets/big/sety-apona-mama.webp",
+  "ingredients": [
+   "Ролл Калифорния(Запеченный) - 8",
+   "Ролл лосось запеченный классический - 6",
+   "Ролл За всё - 8",
+   "Ролл Лосось - 8",
+   "Ролл Копченая курица - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Калифорния(Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kaliforniazapecennyj.webp",
+    "productId": "154"
+   },
+   {
+    "name": "Ролл лосось запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл За всё",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-za-vse.webp",
+    "productId": "80"
+   },
+   {
+    "name": "Ролл Лосось",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Копченая курица",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+    "productId": "188"
+   }
+  ]
+ },
+ {
+  "id": "195",
+  "name": "Сет Бин-ГО",
+  "description": "Ролл Лосось с сыром (Горячие) - 8, Курица копченая (Запеченный) - 8, Сыр Лосось (Запеченный) - 8, С курицей (Горячие) - 8",
+  "price": 1540,
+  "weight": "1000 гр",
+  "pieces": "32 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-bingo.webp",
+  "detailImage": "/images/menu/sets/big/sety-bingo.webp",
+  "ingredients": [
+   "Ролл Лосось с сыром (Горячие) - 8",
+   "Курица копченая (Запеченный) - 8",
+   "Сыр Лосось (Запеченный) - 8",
+   "С курицей (Горячие) - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Лосось с сыром (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos-s-syrom-goracie.webp",
+    "productId": "148"
+   },
+   {
+    "name": "Курица копченая (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл Сыр-лосось (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp",
+    "productId": "156"
+   },
+   {
+    "name": "Ролл С Копченой курицей (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "213"
+   }
+  ]
+ },
+ {
+  "id": "133",
+  "name": "Сет Хот",
+  "description": "Ролл Лосось с сыром (Горячие) - 8, С креветкой (Горячие) - 8, С беконом (Горячие) - 8, С Копченой курицей (Горячие) - 8",
+  "price": 1570,
+  "weight": "880 гр",
+  "pieces": "32 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-hot.webp",
+  "detailImage": "/images/menu/sets/big/sety-hot.webp",
+  "ingredients": [
+   "Ролл Лосось с сыром (Горячие) - 8",
+   "С креветкой (Горячие) - 8",
+   "С беконом (Горячие) - 8",
+   "С Копченой курицей (Горячие) - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Лосось с сыром (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos-s-syrom-goracie.webp",
+    "productId": "148"
+   },
+   {
+    "name": "Ролл С креветкой (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-krevetkoj-goracie.webp",
+    "productId": "150"
+   },
+   {
+    "name": "Ролл С беконом (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-bekonom-goracie.webp",
+    "productId": "147"
+   },
+   {
+    "name": "Ролл С Копченой курицей (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "213"
+   }
+  ]
+ },
+ {
+  "id": "236",
+  "name": "Сет Коле-Филка",
+  "description": "Ролл Калифорния с лососем - 8, Ролл Калифорния с креветкой - 8, Ролл Филадельфия с креветкой - 8, Ролл Филадельфия спешл - 8",
+  "price": 1750,
+  "weight": "1000 гр",
+  "pieces": "32 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-kole--filka.webp",
+  "detailImage": "/images/menu/sets/big/sety-kole--filka.webp",
+  "ingredients": [
+   "Ролл Калифорния с лососем - 8",
+   "Ролл Калифорния с креветкой - 8",
+   "Ролл Филадельфия с креветкой - 8",
+   "Ролл Филадельфия спешл - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Калифорния с лососем",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia-s-lososem.webp",
+    "productId": "84"
+   },
+   {
+    "name": "Ролл Калифорния с креветкой",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia-s-krevetkoj.webp",
+    "productId": "83"
+   },
+   {
+    "name": "Ролл Филадельфия с креветкой",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-s-krevetkoj.webp",
+    "productId": "131"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   }
+  ]
+ },
+ {
+  "id": "282",
+  "name": "Сет Пати тайм",
+  "description": "Чикен (Запеченный) - 8, Ролл лосось запеченный классический - 8, Ролл Калифорния - 8, Тортилья с копченой курицей (горячие) - 8, Ролл Лосось с сыром (Горячие) - 8",
+  "price": 1750,
+  "weight": "1170 гр",
+  "pieces": "40 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-pati-tajm.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-pati-tajm.webp",
+  "ingredients": [
+   "Чикен (Запеченный) - 8",
+   "Ролл лосось запеченный классический - 8",
+   "Ролл Калифорния - 8",
+   "Тортилья с копченой курицей (горячие) - 8",
+   "Ролл Лосось с сыром (Горячие) - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Чикен (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp",
+    "productId": "162"
+   },
+   {
+    "name": "Ролл лосось запеченный классический",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Тортилья с копченой курицей (горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-tortila-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "253"
+   },
+   {
+    "name": "Ролл Лосось с сыром (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos-s-syrom-goracie.webp",
+    "productId": "148"
+   }
+  ]
+ },
+ {
+  "id": "287",
+  "name": "Сет Новогодний",
+  "description": "Ролл лосось запеченный классический - 6, Ролл курица запеченная классическая - 6, Ролл краб запеченный классический - 6, Ролл креветка запеченный классический - 6, С курицей (Горячие) - 8, Тортилья с копченой курицей (горячие) - 8, Фреш - 8",
+  "price": 1790,
+  "weight": "1270 гр",
+  "pieces": "48 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-novogodnij.webp",
+  "detailImage": "/images/menu/sets/big/sety-novogodnij.webp",
+  "ingredients": [
+   "Ролл лосось запеченный классический - 6",
+   "Ролл курица запеченная классическая - 6",
+   "Ролл краб запеченный классический - 6",
+   "Ролл креветка запеченный классический - 6",
+   "С курицей (Горячие) - 8",
+   "Тортилья с копченой курицей (горячие) - 8",
+   "Фреш - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл лосось запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл курица запеченная классическая",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл краб запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-bekonom.webp"
+   },
+   {
+    "name": "Ролл креветка запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-krevetkoj.webp"
+   },
+   {
+    "name": "Ролл С Копченой курицей (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "213"
+   },
+   {
+    "name": "Ролл Тортилья с копченой курицей (горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-tortila-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "253"
+   },
+   {
+    "name": "Ролл Фреш",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-fres.webp",
+    "productId": "116"
+   }
+  ]
+ },
+ {
+  "id": "308",
+  "name": "Сет Юбилей",
+  "description": "Курица копченая (Запеченный) - 6, Ролл краб запеченный классический - 6, Ролл Снежинка - 8, Окианава - 8, Ролл За всё - 8, Ролл Лосось-Огурец - 8, Ролл лосось запеченный классический - 6",
+  "price": 1890,
+  "weight": "1100 гр",
+  "pieces": "50 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety--set-ubilejnyj.webp",
+  "detailImage": "/images/menu/sets/big/sety--set-ubilejnyj.webp",
+  "ingredients": [
+   "Курица копченая (Запеченный) - 6",
+   "Ролл краб запеченный классический - 6",
+   "Ролл Снежинка - 8",
+   "Окианава - 8",
+   "Ролл За всё - 8",
+   "Ролл Лосось-Огурец - 8",
+   "Ролл лосось запеченный классический - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Курица копченая (Запеченный)",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл краб запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-bekonom.webp"
+   },
+   {
+    "name": "Ролл Снежинка",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-roll-snezinka.webp",
+    "productId": "307"
+   },
+   {
+    "name": "Ролл Окианава",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-okinava.webp",
+    "productId": "99"
+   },
+   {
+    "name": "Ролл За всё",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-za-vse.webp",
+    "productId": "80"
+   },
+   {
+    "name": "Ролл Лосось-Огурец",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos-ogurec.webp",
+    "productId": "91"
+   },
+   {
+    "name": "Ролл лосось запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   }
+  ]
+ },
+ {
+  "id": "130",
+  "name": "Сет Big",
+  "description": "Чикен (Запеченный) - 8, Ролл Филадельфия спешл (Запеченный) - 8, Ролл Калифорния(Запеченный) - 8, Сыр-лосось (Запеченный) - 8, Суши Лосось - 2, Суши Креветка - 2",
+  "price": 1950,
+  "weight": "1200 гр",
+  "pieces": "36 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-big.webp",
+  "detailImage": "/images/menu/sets/big/sety-big.webp",
+  "ingredients": [
+   "Чикен (Запеченный) - 8",
+   "Ролл Филадельфия спешл (Запеченный) - 8",
+   "Ролл Калифорния(Запеченный) - 8",
+   "Сыр-лосось (Запеченный) - 8",
+   "Суши Лосось - 2",
+   "Суши Креветка - 2"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Чикен (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp",
+    "productId": "162"
+   },
+   {
+    "name": "Ролл Филадельфия спешл (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl-zapecennyj.webp",
+    "productId": "160"
+   },
+   {
+    "name": "Ролл Калифорния(Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kaliforniazapecennyj.webp",
+    "productId": "154"
+   },
+   {
+    "name": "Ролл Сыр-лосось (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp",
+    "productId": "156"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Суши Креветка",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-krevetka.webp",
+    "productId": "36"
+   }
+  ]
+ },
+ {
+  "id": "42",
+  "name": "Сет Включено \"Все\"",
+  "description": "Ролл Калифорния - 8, Самурай - 8, Ролл Филадельфия спешл (Запеченный) - 8, Ролл Нептун (Горячие) - 8, Ролл Лосось с сыром (Горячие) - 8",
+  "price": 2000,
+  "weight": "1260 гр",
+  "pieces": "40 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-vse-vkluceno.webp",
+  "detailImage": "/images/menu/sets/big/sety-vse-vkluceno.webp",
+  "ingredients": [
+   "Ролл Калифорния - 8",
+   "Самурай - 8",
+   "Ролл Филадельфия спешл (Запеченный) - 8",
+   "Ролл Нептун (Горячие) - 8",
+   "Ролл Лосось с сыром (Горячие) - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Самурай",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-samuraj.webp",
+    "productId": "106"
+   },
+   {
+    "name": "Ролл Филадельфия спешл (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl-zapecennyj.webp",
+    "productId": "160"
+   },
+   {
+    "name": "Ролл Нептун (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-neptun-goracie.webp",
+    "productId": "145"
+   },
+   {
+    "name": "Ролл Лосось с сыром (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-losos-s-syrom-goracie.webp",
+    "productId": "148"
+   }
+  ]
+ },
+ {
+  "id": "59",
+  "name": "Сет №21",
+  "description": "Ролл Огурец - 6, Ролл Лосось - 6, Ролл Нежный - 8, Окианава - 8, Ролл Мексиканский - 8, По-русски - 8, Суши Лосось - 2, Суши Угорь - 1, Ролл Атлантический - 8",
+  "price": 2000,
+  "weight": "1381 гр",
+  "pieces": "55 шт",
+  "calories": 1800,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no21.webp",
+  "detailImage": "/images/menu/sets/big/sety-no21.webp",
+  "ingredients": [
+   "Ролл Огурец - 6",
+   "Ролл Лосось - 6",
+   "Ролл Нежный - 8",
+   "Окианава - 8",
+   "Ролл Мексиканский - 8",
+   "По-русски - 8",
+   "Суши Лосось - 2",
+   "Суши Угорь - 1",
+   "Ролл Атлантический - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Огурец",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ogurec.webp",
+    "productId": "98"
+   },
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Нежный",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-neznyj.webp",
+    "productId": "94"
+   },
+   {
+    "name": "Ролл Окианава",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-okinava.webp",
+    "productId": "99"
+   },
+   {
+    "name": "Ролл Мексиканский",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-meksikanskij.webp",
+    "productId": "93"
+   },
+   {
+    "name": "Ролл По-русски",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-po-russki.webp",
+    "productId": "101"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Суши Угорь",
+    "pieces": "1 шт",
+    "image": "/images/menu/sushi/susi-ugor.webp",
+    "productId": "39"
+   },
+   {
+    "name": "Ролл Атлантический",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-atlanticeskij.webp",
+    "productId": "74"
+   }
+  ]
+ },
+ {
+  "id": "194",
+  "name": "Сет Для семьи",
+  "description": "Ролл Краб - 6, Ролл Такуан - 6, Ролл Копченая курица - 6, Чикен (Запеченный) - 8, Ямайка - 8, Ролл Филадельфия спешл - 8, Ролл Калифорния(Запеченный) - 8",
+  "price": 1800,
+  "weight": "1300 гр",
+  "pieces": "50 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-semejnyj.webp",
+  "detailImage": "/images/menu/sets/big/sety-semejnyj.webp",
+  "ingredients": [
+   "Ролл Краб - 6",
+   "Ролл Такуан - 6",
+   "Ролл Копченая курица - 6",
+   "Чикен (Запеченный) - 8",
+   "Ямайка - 8",
+   "Ролл Филадельфия спешл - 8",
+   "Ролл Калифорния(Запеченный) - 8"
+  ],
+  "allergens": [],
+  "oldPrice": 2000,
+  "setItems": [
+   {
+    "name": "Ролл Краб",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   },
+   {
+    "name": "Ролл Такуан",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-takuan.webp",
+    "productId": "111"
+   },
+   {
+    "name": "Ролл Копченая курица",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+    "productId": "188"
+   },
+   {
+    "name": "Ролл Чикен (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp",
+    "productId": "162"
+   },
+   {
+    "name": "Ролл Ямайка",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-amajka.webp",
+    "productId": "125"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   },
+   {
+    "name": "Ролл Калифорния(Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kaliforniazapecennyj.webp",
+    "productId": "154"
+   }
+  ]
+ },
+ {
+  "id": "197",
+  "name": "Сет Филадельфия",
+  "description": "Ролл Филадельфия - 8, Ролл Филадельфия с угрем - 8, Ролл Филадельфия спешл - 8, Ролл Филадельфия с креветкой - 8",
+  "price": 2100,
+  "weight": "850 гр",
+  "pieces": "32 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-filadelfia.webp",
+  "detailImage": "/images/menu/sets/big/sety-filadelfia.webp",
+  "ingredients": [
+   "Ролл Филадельфия - 8",
+   "Ролл Филадельфия с угрем - 8",
+   "Ролл Филадельфия спешл - 8",
+   "Ролл Филадельфия с креветкой - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Филадельфия",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia.webp",
+    "productId": "113"
+   },
+   {
+    "name": "Ролл Филадельфия с угрем",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-s-ugrem.webp",
+    "productId": "114"
+   },
+   {
+    "name": "Ролл Филадельфия спешл",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-spesl.webp",
+    "productId": "115"
+   },
+   {
+    "name": "Ролл Филадельфия с креветкой",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-s-krevetkoj.webp",
+    "productId": "131"
+   }
+  ]
+ },
+ {
+  "id": "301",
+  "name": "Сет Любовный",
+  "description": "Ролл краб запеченный классический - 6, Самурай - 8, Овара (запеченный) - 8, Ролл За всё - 8, Тортилья с копченой курицей - 8, Ролл курица запеченная классическая - 6",
+  "price": 1750,
+  "weight": "1100 гр",
+  "pieces": "44 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-love-is.webp",
+  "detailImage": "/images/menu/sets/big/sety-love-is.webp",
+  "ingredients": [
+   "Ролл краб запеченный классический - 6",
+   "Самурай - 8",
+   "Овара (запеченный) - 8",
+   "Ролл За всё - 8",
+   "Тортилья с копченой курицей - 8",
+   "Ролл курица запеченная классическая - 6"
+  ],
+  "allergens": [],
+  "oldPrice": 2100,
+  "setItems": [
+   {
+    "name": "Ролл краб запеченный классический",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-bekonom.webp"
+   },
+   {
+    "name": "Ролл Самурай",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-samuraj.webp",
+    "productId": "106"
+   },
+   {
+    "name": "Ролл Овара (запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ovara-zapecennyj.webp",
+    "productId": "250"
+   },
+   {
+    "name": "Ролл За всё",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-za-vse.webp",
+    "productId": "80"
+   },
+   {
+    "name": "Ролл Тортилья с копченой курицей",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-tortila-s-kopcenoj-kuricej.webp",
+    "productId": "257"
+   },
+   {
+    "name": "Ролл курица запеченная классическая",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   }
+  ]
+ },
+ {
+  "id": "362",
+  "name": "Сет Дешево и сердито",
+  "description": "Сырный краб - 8, Сырный с курицей (запеченный) - 8, Филадельфия Лайт - 8, Ролл Краб - 6, Лосось классический (запеченный) - 6, запеченный Краб лосось - 8, ролл Копченая курица - 6",
+  "price": 1800,
+  "weight": "1500 гр",
+  "pieces": "50 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-desevo-i-serdito.webp",
+  "detailImage": "/images/menu/sets/big/sety-desevo-i-serdito.webp",
+  "ingredients": [
+   "Сырный краб - 8",
+   "Сырный с курицей (запеченный) - 8",
+   "Филадельфия Лайт - 8",
+   "Ролл Краб - 6",
+   "Лосось классический (запеченный) - 6",
+   "запеченный Краб лосось - 8",
+   "ролл Копченая курица - 6"
+  ],
+  "allergens": [],
+  "oldPrice": 2300,
+  "setItems": [
+   {
+    "name": "Суши Сырный краб",
+    "pieces": "8 шт",
+    "image": "/images/menu/sushi/susi-syrnyj-krab.webp",
+    "productId": "199"
+   },
+   {
+    "name": "Сырный с курицей (запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   },
+   {
+    "name": "Филадельфия Лайт",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciz-losos.webp"
+   },
+   {
+    "name": "Ролл Краб",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   },
+   {
+    "name": "Лосось классический (запеченный)",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   },
+   {
+    "name": "Запеченный Краб лосось",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл Копченая курица",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+    "productId": "188"
+   }
+  ]
+ },
+ {
+  "id": "239",
+  "name": "Сет По душе",
+  "description": "Чикен (Запеченный) - 8, Ролл Запеченный в стружке тунца - 8, С курицей (Горячие) - 8, С беконом (Горячие) - 8, Чикен - 8, Ролл Норвежский - 8",
+  "price": 2450,
+  "weight": "1400 гр",
+  "pieces": "48 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-ot-dusi.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-ot-dusi.webp",
+  "ingredients": [
+   "Чикен (Запеченный) - 8",
+   "Ролл Запеченный в стружке тунца - 8",
+   "С курицей (Горячие) - 8",
+   "С беконом (Горячие) - 8",
+   "Чикен - 8",
+   "Ролл Норвежский - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Чикен (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp",
+    "productId": "162"
+   },
+   {
+    "name": "Ролл Запеченный в стружке тунца",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-v-struzke-tunca.webp",
+    "productId": "231"
+   },
+   {
+    "name": "Ролл С Копченой курицей (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-kopcenoj-kuricej-goracie.webp",
+    "productId": "213"
+   },
+   {
+    "name": "Ролл С беконом (Горячие)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-s-bekonom-goracie.webp",
+    "productId": "147"
+   },
+   {
+    "name": "Ролл Чикен",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciken.webp",
+    "productId": "119"
+   },
+   {
+    "name": "Ролл Норвежский",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-norvezskij.webp",
+    "productId": "95"
+   }
+  ]
+ },
+ {
+  "id": "237",
+  "name": "Сет Ядреный",
+  "description": "Ролл Мексиканский запеченный - 8, Ролл Запеченный с креветкой - 8, Ролл Вулкан запеченный - 8, Ролл Запеченный с беконом - 8, Ролл Запеченный в стружке тунца - 8, Сыр-лосось (Запеченный) - 8",
+  "price": 2500,
+  "weight": "1900 гр",
+  "pieces": "48 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-adrena-kopot.webp",
+  "detailImage": "/images/menu/sets/big/sety-adrena-kopot.webp",
+  "ingredients": [
+   "Ролл Мексиканский запеченный - 8",
+   "Ролл Запеченный с креветкой - 8",
+   "Ролл Вулкан запеченный - 8",
+   "Ролл Запеченный с беконом - 8",
+   "Ролл Запеченный в стружке тунца - 8",
+   "Сыр-лосось (Запеченный) - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Мексиканский запеченный",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-meksikanskij-zapecennyj.webp",
+    "productId": "227"
+   },
+   {
+    "name": "Ролл Запеченный с креветкой",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-krevetkoj.webp",
+    "productId": "228"
+   },
+   {
+    "name": "Ролл Вулкан запеченный",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-vulkan-zapecennyj.webp",
+    "productId": "229"
+   },
+   {
+    "name": "Ролл Запеченный с беконом",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-bekonom.webp",
+    "productId": "230"
+   },
+   {
+    "name": "Ролл Запеченный в стружке тунца",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-v-struzke-tunca.webp",
+    "productId": "231"
+   },
+   {
+    "name": "Ролл Сыр-лосось (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp",
+    "productId": "156"
+   }
+  ]
+ },
+ {
+  "id": "260",
+  "name": "Сет Бомбический",
+  "description": "Фреш - 8, Ролл Овара - 8, Сыр Лосось (Запеченный) - 8, Тортилья с копченой курицей - 8, Тортилья с крабом - 8, Шиитаке с сыром (Запеченный) - 8, Ролл Краб - 6, ролл Копченая курица - 6, Ролл Такуан - 6, Ролл Огурец - 6",
+  "price": 2500,
+  "weight": "1800 гр",
+  "pieces": "72 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-bomba.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-bomba.webp",
+  "ingredients": [
+   "Фреш - 8",
+   "Ролл Овара - 8",
+   "Сыр Лосось (Запеченный) - 8",
+   "Тортилья с копченой курицей - 8",
+   "Тортилья с крабом - 8",
+   "Шиитаке с сыром (Запеченный) - 8",
+   "Ролл Краб - 6",
+   "ролл Копченая курица - 6",
+   "Ролл Такуан - 6",
+   "Ролл Огурец - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Фреш",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-fres.webp",
+    "productId": "116"
+   },
+   {
+    "name": "Ролл Овара",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ovara.webp",
+    "productId": "104"
+   },
+   {
+    "name": "Ролл Сыр-лосось (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp",
+    "productId": "156"
+   },
+   {
+    "name": "Ролл Тортилья с копченой курицей",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-tortila-s-kopcenoj-kuricej.webp",
+    "productId": "257"
+   },
+   {
+    "name": "Ролл Тортилья с крабом",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-tortila-s-krabom.webp",
+    "productId": "258"
+   },
+   {
+    "name": "Ролл Шиитаке с сыром (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-siitake-s-syrom-zapecennyj.webp",
+    "productId": "161"
+   },
+   {
+    "name": "Ролл Краб",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   },
+   {
+    "name": "Ролл Копченая курица",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+    "productId": "188"
+   },
+   {
+    "name": "Ролл Такуан",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-takuan.webp",
+    "productId": "111"
+   },
+   {
+    "name": "Ролл Огурец",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ogurec.webp",
+    "productId": "98"
+   }
+  ]
+ },
+ {
+  "id": "376",
+  "name": "Сет Большой комбо",
+  "description": "Онигири с копченой курицей - 2, Пицца с курицей и луком - 1, добрый кола - 1, Картофель фри - 1, Стрипсы - 1",
+  "price": 2000,
+  "weight": "",
+  "pieces": "6 шт",
+  "category": "sets",
+  "image": "/images/menu/rolls/rolly-onigiri-s-kopcenoj-kuricej.webp",
+  "detailImage": "/images/menu/rolls/big/rolly-onigiri-s-kopcenoj-kuricej.webp",
+  "ingredients": [
+   "Онигири с копченой курицей - 2",
+   "Пицца с курицей и луком - 1",
+   "добрый кола - 1",
+   "Картофель фри - 1",
+   "Стрипсы - 1"
+  ],
+  "allergens": [],
+  "oldPrice": 2500,
+  "setItems": [
+   {
+    "name": "Онигири с копченой курицей",
+    "pieces": "2 шт",
+    "image": "/images/menu/rolls/rolly-onigiri-s-kopcenoj-kuricej.webp",
+    "productId": "366"
+   },
+   {
+    "name": "Пицца с курицей и луком",
+    "pieces": "1 шт",
+    "image": "/images/goods/Good242-edc0a513ce-1.jpg"
+   },
+   {
+    "name": "Добрый кола",
+    "pieces": "1 шт"
+   },
+   {
+    "name": "Картофель фри",
+    "pieces": "1 шт",
+    "image": "/images/goods/Good165-277872b04c-1.jpg",
+    "productId": "165"
+   },
+   {
+    "name": "Стрипсы",
+    "pieces": "1 шт",
+    "image": "/images/goods/Good357-32f3c5ed76-1.jpg",
+    "productId": "357"
+   }
+  ]
+ },
+ {
+  "id": "377",
+  "name": "Сет Зимний",
+  "description": "Креветка (Запеченный) - 8, запеченный Краб лосось - 8, Филадельфия Лайт - 8, Сырный краб - 8, Курица копченая (Запеченный) - 6, ролл Копченый с беконом - 8",
+  "price": 1750,
+  "weight": "1300 гр",
+  "pieces": "46 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-zimnij.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-zimnij.webp",
+  "ingredients": [
+   "Креветка (Запеченный) - 8",
+   "запеченный Краб лосось - 8",
+   "Филадельфия Лайт - 8",
+   "Сырный краб - 8",
+   "Курица копченая (Запеченный) - 6",
+   "ролл Копченый с беконом - 8"
+  ],
+  "allergens": [],
+  "oldPrice": 2600,
+  "setItems": [
+   {
+    "name": "Креветка (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-krevetkoj.webp"
+   },
+   {
+    "name": "Запеченный Краб лосось",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp"
+   },
+   {
+    "name": "Филадельфия Лайт",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciz-losos.webp"
+   },
+   {
+    "name": "Суши Сырный краб",
+    "pieces": "8 шт",
+    "image": "/images/menu/sushi/susi-syrnyj-krab.webp",
+    "productId": "199"
+   },
+   {
+    "name": "Курица копченая (Запеченный)",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл Копченый с беконом",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-po-russki.webp"
+   }
+  ]
+ },
+ {
+  "id": "45",
+  "name": "Сет Море",
+  "description": "Чиз лосось - 8, Ролл Дракон - 8, Ролл Лосось - 6, Ролл Калифорния - 8, Ролл Филадельфия - 8, Суши Лосось - 2, Суши Угорь - 2, Суши Чука - 2, Ролл Креветка - 6, Ролл Краб - 6",
+  "price": 2650,
+  "weight": "1443 гр",
+  "pieces": "56 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-morskoj.webp",
+  "detailImage": "/images/menu/sets/big/sety-morskoj.webp",
+  "ingredients": [
+   "Чиз лосось - 8",
+   "Ролл Дракон - 8",
+   "Ролл Лосось - 6",
+   "Ролл Калифорния - 8",
+   "Ролл Филадельфия - 8",
+   "Суши Лосось - 2",
+   "Суши Угорь - 2",
+   "Суши Чука - 2",
+   "Ролл Креветка - 6",
+   "Ролл Краб - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Чиз лосось",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciz-losos.webp",
+    "productId": "117"
+   },
+   {
+    "name": "Ролл Дракон",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-drakon.webp",
+    "productId": "78"
+   },
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Филадельфия",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia.webp",
+    "productId": "113"
+   },
+   {
+    "name": "Суши Лосось",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-losos.webp",
+    "productId": "37"
+   },
+   {
+    "name": "Суши Угорь",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-ugor.webp",
+    "productId": "39"
+   },
+   {
+    "name": "Суши Чука",
+    "pieces": "2 шт",
+    "image": "/images/menu/sushi/susi-cuka.webp",
+    "productId": "40"
+   },
+   {
+    "name": "Ролл Креветка",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krevetka.webp",
+    "productId": "89"
+   },
+   {
+    "name": "Ролл Краб",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   }
+  ]
+ },
+ {
+  "id": "60",
+  "name": "Сет №22",
+  "description": "Ролл Майами - 8, Чиз лосось - 8, Ролл Филадельфия - 8, Ролл Калифорния - 8, Ролл Калифорния с лососем - 8, Ролл Атлантический - 8, Ролл За всё - 8",
+  "price": 2800,
+  "weight": "1530 гр",
+  "pieces": "56 шт",
+  "calories": 1946,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no22.webp",
+  "detailImage": "/images/menu/sets/big/sety-no22.webp",
+  "ingredients": [
+   "Ролл Майами - 8",
+   "Чиз лосось - 8",
+   "Ролл Филадельфия - 8",
+   "Ролл Калифорния - 8",
+   "Ролл Калифорния с лососем - 8",
+   "Ролл Атлантический - 8",
+   "Ролл За всё - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Майами",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-majami.webp",
+    "productId": "92"
+   },
+   {
+    "name": "Ролл Чиз лосось",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciz-losos.webp",
+    "productId": "117"
+   },
+   {
+    "name": "Ролл Филадельфия",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia.webp",
+    "productId": "113"
+   },
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Калифорния с лососем",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia-s-lososem.webp",
+    "productId": "84"
+   },
+   {
+    "name": "Ролл Атлантический",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-atlanticeskij.webp",
+    "productId": "74"
+   },
+   {
+    "name": "Ролл За всё",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-za-vse.webp",
+    "productId": "80"
+   }
+  ]
+ },
+ {
+  "id": "62",
+  "name": "Сет №24",
+  "description": "Ролл Нежный - 8, Окианава - 8, Ролл Лосось - 6, Самурай - 8, По-русски - 8, Ролл Копченая курица - 6, Ролл Калифорния - 8, Ролл Гейша - 4, Ролл Атлантический - 8, Ролл Мексиканский - 8, Шиитаки с сыром - 8, Ролл Краб - 6",
+  "price": 3200,
+  "weight": "2160 гр",
+  "pieces": "86 шт",
+  "calories": 2813,
+  "category": "sets",
+  "image": "/images/menu/sets/sety-no24.webp",
+  "detailImage": "/images/menu/sets/big/sety-no24.webp",
+  "ingredients": [
+   "Ролл Нежный - 8",
+   "Окианава - 8",
+   "Ролл Лосось - 6",
+   "Самурай - 8",
+   "По-русски - 8",
+   "Ролл Копченая курица - 6",
+   "Ролл Калифорния - 8",
+   "Ролл Гейша - 4",
+   "Ролл Атлантический - 8",
+   "Ролл Мексиканский - 8",
+   "Шиитаки с сыром - 8",
+   "Ролл Краб - 6"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Нежный",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-neznyj.webp",
+    "productId": "94"
+   },
+   {
+    "name": "Ролл Окианава",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-okinava.webp",
+    "productId": "99"
+   },
+   {
+    "name": "Ролл Лосось",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-losos.webp",
+    "productId": "90"
+   },
+   {
+    "name": "Ролл Самурай",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-samuraj.webp",
+    "productId": "106"
+   },
+   {
+    "name": "Ролл По-русски",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-po-russki.webp",
+    "productId": "101"
+   },
+   {
+    "name": "Ролл Копченая курица",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-kopcenaa-kurica.webp",
+    "productId": "188"
+   },
+   {
+    "name": "Ролл Калифорния",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-kalifornia.webp",
+    "productId": "82"
+   },
+   {
+    "name": "Ролл Гейша",
+    "pieces": "4 шт",
+    "image": "/images/menu/rolls/rolly-gejsa.webp",
+    "productId": "77"
+   },
+   {
+    "name": "Ролл Атлантический",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-atlanticeskij.webp",
+    "productId": "74"
+   },
+   {
+    "name": "Ролл Мексиканский",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-meksikanskij.webp",
+    "productId": "93"
+   },
+   {
+    "name": "Ролл Шиитаке с сыром",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-siitake-s-syrom.webp",
+    "productId": "204"
+   },
+   {
+    "name": "Ролл Краб",
+    "pieces": "6 шт",
+    "image": "/images/menu/rolls/rolly-krab.webp",
+    "productId": "87"
+   }
+  ]
+ },
+ {
+  "id": "240",
+  "name": "Сет Лас Вегас",
+  "description": "Сыр-лосось (Запеченный) - 8, Ролл Вулкан запеченный - 8, Ролл Запеченный в стружке тунца - 8, Ролл Мексиканский запеченный - 8, Курица копченая (Запеченный) - 8, Ролл Запеченный с беконом - 8, Ролл Дракон - 8, Ролл Филадельфия с креветкой - 8, Ролл Евразия - 8, Самурай - 8",
+  "price": 4400,
+  "weight": "2500 гр",
+  "pieces": "80 шт",
+  "category": "sets",
+  "image": "/images/menu/sets/sety-set-las-vegas.webp",
+  "detailImage": "/images/menu/sets/big/sety-set-las-vegas.webp",
+  "ingredients": [
+   "Сыр-лосось (Запеченный) - 8",
+   "Ролл Вулкан запеченный - 8",
+   "Ролл Запеченный в стружке тунца - 8",
+   "Ролл Мексиканский запеченный - 8",
+   "Курица копченая (Запеченный) - 8",
+   "Ролл Запеченный с беконом - 8",
+   "Ролл Дракон - 8",
+   "Ролл Филадельфия с креветкой - 8",
+   "Ролл Евразия - 8",
+   "Самурай - 8"
+  ],
+  "allergens": [],
+  "setItems": [
+   {
+    "name": "Ролл Сыр-лосось (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-syr-losos-zapecennyj.webp",
+    "productId": "156"
+   },
+   {
+    "name": "Ролл Вулкан запеченный",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-vulkan-zapecennyj.webp",
+    "productId": "229"
+   },
+   {
+    "name": "Ролл Запеченный в стружке тунца",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-v-struzke-tunca.webp",
+    "productId": "231"
+   },
+   {
+    "name": "Ролл Мексиканский запеченный",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-meksikanskij-zapecennyj.webp",
+    "productId": "227"
+   },
+   {
+    "name": "Курица копченая (Запеченный)",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-ciken-zapecennyj.webp"
+   },
+   {
+    "name": "Ролл Запеченный с беконом",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-zapecennyj-s-bekonom.webp",
+    "productId": "230"
+   },
+   {
+    "name": "Ролл Дракон",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-drakon.webp",
+    "productId": "78"
+   },
+   {
+    "name": "Ролл Филадельфия с креветкой",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-filadelfia-s-krevetkoj.webp",
+    "productId": "131"
+   },
+   {
+    "name": "Ролл Евразия",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-evrazia.webp",
+    "productId": "79"
+   },
+   {
+    "name": "Ролл Самурай",
+    "pieces": "8 шт",
+    "image": "/images/menu/rolls/rolly-samuraj.webp",
+    "productId": "106"
+   }
+  ]
+ },
+ {
+  "id": "40",
+  "name": "Суши Чука",
+  "description": "Рис, Нори, Чука салат",
+  "price": 100,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-cuka.webp",
+  "detailImage": "/images/menu/sushi/big/susi-cuka.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Чука салат"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "36",
+  "name": "Суши Креветка",
+  "description": "Рис, Нори, Креветка",
+  "price": 145,
+  "weight": "32 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-krevetka.webp",
+  "detailImage": "/images/menu/sushi/big/susi-krevetka.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Креветка"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "37",
+  "name": "Суши Лосось",
+  "description": "Рис, Нори, Лосось",
+  "price": 145,
+  "weight": "32 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-losos.webp",
+  "detailImage": "/images/menu/sushi/big/susi-losos.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "38",
+  "name": "Суши Спайси Лосось",
+  "description": "Рис, Нори, Лосось спайси",
+  "price": 165,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-spajsi-losos.webp",
+  "detailImage": "/images/menu/sushi/big/susi-spajsi-losos.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Лосось спайси"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "190",
+  "name": "Суши Сырный лосось",
+  "description": "Рис, Нори, Сыр Буко, Лосось",
+  "price": 165,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-syrnyj-losos.webp",
+  "detailImage": "/images/menu/sushi/big/susi-syrnyj-losos.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Лосось"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "191",
+  "name": "Суши Спайси Краб",
+  "description": "Рис, Нори, Спайси соус, Имитация краба",
+  "price": 165,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-spajsi-krab.webp",
+  "detailImage": "/images/menu/sushi/big/susi-spajsi-krab.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Спайси соус",
+   "Имитация краба"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "192",
+  "name": "Суши Спайси Креветка",
+  "description": "Рис, Нори, Креветка, Спайси соус",
+  "price": 165,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-spajsi-krevetka.webp",
+  "detailImage": "/images/menu/sushi/big/susi-spajsi-krevetka.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Креветка",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "193",
+  "name": "Суши Сырная креветка",
+  "description": "Рис, Нори, Креветка, Сыр Буко",
+  "price": 165,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-syrnaa-krevetka.webp",
+  "detailImage": "/images/menu/sushi/big/susi-syrnaa-krevetka.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Креветка",
+   "Сыр Буко"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "199",
+  "name": "Суши Сырный краб",
+  "description": "Рис, Нори, Сыр Буко, Имитация краба",
+  "price": 165,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-syrnyj-krab.webp",
+  "detailImage": "/images/menu/sushi/big/susi-syrnyj-krab.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Сыр Буко",
+   "Имитация краба"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "200",
+  "name": "Суши Сырный угорь",
+  "description": "Рис, Нори, Угорь, Сыр Буко",
+  "price": 165,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-syrnyj-ugor.webp",
+  "detailImage": "/images/menu/sushi/big/susi-syrnyj-ugor.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Сыр Буко"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "201",
+  "name": "Суши Спайси Угорь",
+  "description": "Рис, Нори, Угорь, Спайси соус",
+  "price": 165,
+  "weight": "35 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-spajsi-ugor.webp",
+  "detailImage": "/images/menu/sushi/big/susi-spajsi-ugor.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь",
+   "Спайси соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "39",
+  "name": "Суши Угорь",
+  "description": "Рис, Нори, Угорь",
+  "price": 220,
+  "weight": "32 гр",
+  "category": "sushi",
+  "image": "/images/menu/sushi/susi-ugor.webp",
+  "detailImage": "/images/menu/sushi/big/susi-ugor.webp",
+  "ingredients": [
+   "Рис",
+   "Нори",
+   "Угорь"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "7",
+  "name": "Пицца Маргарита",
+  "description": "Помидор, Сливочный соус, Сыр моцарелла, Сыр дорблю, Сыр пармезан",
+  "price": 750,
+  "weight": "800 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good7-32f36c00d0-1.jpg",
+  "ingredients": [
+   "Помидор",
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Сыр дорблю",
+   "Сыр пармезан"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "273",
+  "name": "Пицца Ветчина и сыр",
+  "description": "Сливочный соус, Ветчина, Сыр",
+  "price": 750,
+  "weight": "750 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good273-19434d64b0-1.jpg",
+  "ingredients": [
+   "Сливочный соус",
+   "Ветчина",
+   "Сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "6",
+  "name": "Пицца Мама Миа",
+  "description": "Помидор, Сливочный соус, Сыр моцарелла, Соус томатный, Ветчина",
+  "price": 800,
+  "weight": "800 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good6-049154be5a-1.jpg",
+  "ingredients": [
+   "Помидор",
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Соус томатный",
+   "Ветчина"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "16",
+  "name": "Пицца 4 сыра",
+  "description": "Сливочный соус, Сыр моцарелла, Сыр дорблю, Сыр мраморный, Сыр пармезан, Сливочный сыр",
+  "price": 800,
+  "weight": "750 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good16-a37bad870e-1.jpg",
+  "ingredients": [
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Сыр дорблю",
+   "Сыр мраморный",
+   "Сыр пармезан",
+   "Сливочный сыр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "18",
+  "name": "Пицца Гаваи",
+  "description": "Паприка, Сливочный соус, Сыр моцарелла, Ананас, Куриная грудка, Грибы",
+  "price": 800,
+  "weight": "900 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good18-7ffee6eead-1.jpg",
+  "ingredients": [
+   "Паприка",
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Ананас",
+   "Куриная грудка",
+   "Грибы"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "21",
+  "name": "Пицца Италия",
+  "description": "Сливочный соус, Сыр моцарелла, Грибы, Соус томатный, Ветчина",
+  "price": 800,
+  "weight": "800 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good21-80bf075ea6-1.jpg",
+  "ingredients": [
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Грибы",
+   "Соус томатный",
+   "Ветчина"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "9",
+  "name": "Пицца Пепперони",
+  "description": "Помидор, Сливочный соус, Сыр моцарелла, Соус томатный, Пепперони, Халапеньо",
+  "price": 850,
+  "weight": "850 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good9-9b10797bac-1.jpg",
+  "ingredients": [
+   "Помидор",
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Соус томатный",
+   "Пепперони",
+   "Халапеньо"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "19",
+  "name": "Пицца Баварская",
+  "description": "Сливочный соус, Сыр моцарелла, Грибы, Соус томатный, Баварские колбаски, Соленые огурцы",
+  "price": 850,
+  "weight": "850 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good19-dc7f6807f4-1.jpg",
+  "ingredients": [
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Грибы",
+   "Соус томатный",
+   "Баварские колбаски",
+   "Соленые огурцы"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "243",
+  "name": "Пицца По деревенски",
+  "description": "Курица, Сыр моцарелла, Грибы, лук репчатый, огурцы корнишоны",
+  "price": 850,
+  "weight": "900 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good243-6ea1f44d2a-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Сыр моцарелла",
+   "Грибы",
+   "лук репчатый",
+   "огурцы корнишоны"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "244",
+  "name": "Пицца Нежная",
+  "description": "Курица, Сыр моцарелла, Ветчина, Маслины, лук репчатый",
+  "price": 850,
+  "weight": "850 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good244-cb871d1aa7-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Сыр моцарелла",
+   "Ветчина",
+   "Маслины",
+   "лук репчатый"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "268",
+  "name": "Пицца 50 на 50",
+  "description": "1/2 Италия, 1/2 пепперони",
+  "price": 850,
+  "weight": "800 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good268-3f381e35d1-1.jpg",
+  "ingredients": [
+   "1/2 Италия",
+   "1/2 пепперони"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "272",
+  "name": "Пицца Марокко",
+  "description": "Курица, Сливочный соус, Сыр моцарелла, Ананас",
+  "price": 750,
+  "weight": "800 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good272-297b538513-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Ананас"
+  ],
+  "allergens": [],
+  "oldPrice": 850
+ },
+ {
+  "id": "350",
+  "name": "Пицца Грибная",
+  "description": "Сыр моцарелла, Маринованные опята, сливочно грибная основа, грибы",
+  "price": 850,
+  "weight": "1000 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good350-eb4715c04c-1.jpg",
+  "ingredients": [
+   "Сыр моцарелла",
+   "Маринованные опята",
+   "сливочно грибная основа",
+   "грибы"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "352",
+  "name": "Пицца Мехико",
+  "description": "Перец болгарский, Помидор, Сыр моцарелла, Халапеньо, сливочно томатная основа, Маринованная курица",
+  "price": 850,
+  "weight": "1000 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good352-0af992c69d-1.jpg",
+  "ingredients": [
+   "Перец болгарский",
+   "Помидор",
+   "Сыр моцарелла",
+   "Халапеньо",
+   "сливочно томатная основа",
+   "Маринованная курица"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "8",
+  "name": "Пицца Морская",
+  "description": "Креветка, Лосось, Сливочный соус, Сыр моцарелла, Сыр пармезан, Грибы, Маслины",
+  "price": 900,
+  "weight": "850 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good8-1b4f08def0-1.jpg",
+  "ingredients": [
+   "Креветка",
+   "Лосось",
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Сыр пармезан",
+   "Грибы",
+   "Маслины"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "126",
+  "name": "Пицца Новинка",
+  "description": "Бекон, Помидор, Сливочный соус, Сыр моцарелла, Грибы, Соус томатный, Пепперони",
+  "price": 900,
+  "weight": "900 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good126-1b27632803-1.jpg",
+  "ingredients": [
+   "Бекон",
+   "Помидор",
+   "Сливочный соус",
+   "Сыр моцарелла",
+   "Грибы",
+   "Соус томатный",
+   "Пепперони"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "242",
+  "name": "Пицца Барбекю",
+  "description": "Сыр моцарелла, Баварские колбаски, Пепперони, лук репчатый, соус барбекю, огурцы корнишоны",
+  "price": 900,
+  "weight": "850 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good242-edc0a513ce-1.jpg",
+  "ingredients": [
+   "Сыр моцарелла",
+   "Баварские колбаски",
+   "Пепперони",
+   "лук репчатый",
+   "соус барбекю",
+   "огурцы корнишоны"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "353",
+  "name": "Пицца Два мяса",
+  "description": "Сыр моцарелла, Ветчина, карбонад, Сливочная основа",
+  "price": 900,
+  "weight": "1000 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good353-3b3b541b74-1.jpg",
+  "ingredients": [
+   "Сыр моцарелла",
+   "Ветчина",
+   "карбонад",
+   "Сливочная основа"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "355",
+  "name": "Пицца Домашняя",
+  "description": "Помидор, Сыр моцарелла, сливочно грибная основа, грибы, Маринованная курица",
+  "price": 900,
+  "weight": "1000 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good355-9e09a06c7d-1.jpg",
+  "ingredients": [
+   "Помидор",
+   "Сыр моцарелла",
+   "сливочно грибная основа",
+   "грибы",
+   "Маринованная курица"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "17",
+  "name": "Пицца 4 сезона",
+  "description": "Сливочный соус, 1/4 4 сыра, 1/4 морская, 1/4 пепперони, 1/4 мама миа",
+  "price": 950,
+  "weight": "900 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good17-f6a189d556-1.jpg",
+  "ingredients": [
+   "Сливочный соус",
+   "1/4 4 сыра",
+   "1/4 морская",
+   "1/4 пепперони",
+   "1/4 мама миа"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "241",
+  "name": "Пицца Мясная",
+  "description": "Курица, Бекон, Сыр моцарелла, Грибы, Ветчина",
+  "price": 1000,
+  "weight": "900 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good241-e4a0afd7e6-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Бекон",
+   "Сыр моцарелла",
+   "Грибы",
+   "Ветчина"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "356",
+  "name": "Пицца Карбонад",
+  "description": "Помидор, Сыр моцарелла, Соленые огурцы, лук репчатый, Соус Терияки, грибы, сливочно томатная основа, карбонад, Маринованная курица",
+  "price": 1050,
+  "weight": "1000 гр",
+  "size": "36 см",
+  "category": "pizza",
+  "image": "/images/goods/Good356-16320c07e5-1.jpg",
+  "ingredients": [
+   "Помидор",
+   "Сыр моцарелла",
+   "Соленые огурцы",
+   "лук репчатый",
+   "Соус Терияки",
+   "грибы",
+   "сливочно томатная основа",
+   "карбонад",
+   "Маринованная курица"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "333",
+  "name": "Лапша рисовая с курицей",
+  "description": "Курица, Кунжут, Лапша рисовая, Овощной микс, Соус кисло сладкий",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good333-0f0e28f891-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Кунжут",
+   "Лапша рисовая",
+   "Овощной микс",
+   "Соус кисло сладкий"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "334",
+  "name": "Лапша гречневая с курицей",
+  "description": "Курица, Кунжут, Соевый соус, Овощной микс, Лапша гречневая",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good334-ba48c20a44-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Кунжут",
+   "Соевый соус",
+   "Овощной микс",
+   "Лапша гречневая"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "335",
+  "name": "Лапша рисовая с морепродуктами",
+  "description": "Кунжут, Лапша рисовая, Овощной микс, Морепродукты, Соус Терияки",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good335-37b28ccb3f-1.jpg",
+  "ingredients": [
+   "Кунжут",
+   "Лапша рисовая",
+   "Овощной микс",
+   "Морепродукты",
+   "Соус Терияки"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "336",
+  "name": "Лапша рисовая со свининой",
+  "description": "Кунжут, Лапша рисовая, Овощной микс, Свинина, Соус Кимчи",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good336-472b99a551-1.jpg",
+  "ingredients": [
+   "Кунжут",
+   "Лапша рисовая",
+   "Овощной микс",
+   "Свинина",
+   "Соус Кимчи"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "338",
+  "name": "Лапша пшеничная с курицей",
+  "description": "Курица, Кунжут, Овощной микс, Соус Терияки, Лапша пшеничная",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good338-67d560ebfc-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Кунжут",
+   "Овощной микс",
+   "Соус Терияки",
+   "Лапша пшеничная"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "339",
+  "name": "Лапша пшеничная со свининой",
+  "description": "Кунжут, Овощной микс, Соус Терияки, Свинина, Лапша пшеничная",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good339-a14af5d85a-1.jpg",
+  "ingredients": [
+   "Кунжут",
+   "Овощной микс",
+   "Соус Терияки",
+   "Свинина",
+   "Лапша пшеничная"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "340",
+  "name": "Лапша яичная с курицей",
+  "description": "Курица, Кунжут, Овощной микс, Соус кисло сладкий, Лапша яичная.",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good340-4cd5fa4a70-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Кунжут",
+   "Овощной микс",
+   "Соус кисло сладкий",
+   "Лапша яичная."
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "342",
+  "name": "Рис Тяхан с курицей",
+  "description": "Рис, Курица, Кунжут, Овощной микс, Соус Терияки",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good342-206630114b-1.jpg",
+  "ingredients": [
+   "Рис",
+   "Курица",
+   "Кунжут",
+   "Овощной микс",
+   "Соус Терияки"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "343",
+  "name": "Рис Тяхан с морепродуктами",
+  "description": "Рис, Кунжут, Овощной микс, Морепродукты, Соус Терияки",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good343-5c5de6f6a0-1.jpg",
+  "ingredients": [
+   "Рис",
+   "Кунжут",
+   "Овощной микс",
+   "Морепродукты",
+   "Соус Терияки"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "344",
+  "name": "Рис Тяхан со свининой",
+  "description": "Рис, Кунжут, Овощной микс, Соус Терияки, Свинина",
+  "price": 500,
+  "weight": "450 гр",
+  "category": "wok",
+  "image": "/images/goods/Good344-d5d50e8580-1.jpg",
+  "ingredients": [
+   "Рис",
+   "Кунжут",
+   "Овощной микс",
+   "Соус Терияки",
+   "Свинина"
+  ],
+  "allergens": [],
+  "oldPrice": 550
+ },
+ {
+  "id": "165",
+  "name": "Картофель фри",
+  "description": "Картофель",
+  "price": 280,
+  "weight": "230 гр",
+  "category": "snacks",
+  "image": "/images/goods/Good165-277872b04c-1.jpg",
+  "ingredients": [
+   "Картофель"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "168",
+  "name": "Луковые кольца в кляре",
+  "description": "Кляр, Луковые кольца",
+  "price": 320,
+  "weight": "180 гр",
+  "category": "snacks",
+  "image": "/images/goods/Good168-8e6f8c9ce2-1.jpg",
+  "ingredients": [
+   "Кляр",
+   "Луковые кольца"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "267",
+  "name": "Картофель по деревенски",
+  "description": "Картофель",
+  "price": 320,
+  "weight": "230 гр",
+  "category": "snacks",
+  "image": "/images/goods/Good267-6d9ff3fe40-1.jpg",
+  "ingredients": [
+   "Картофель"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "357",
+  "name": "Стрипсы",
+  "description": "Курица, сухари",
+  "price": 330,
+  "weight": "",
+  "pieces": "5 шт",
+  "category": "snacks",
+  "image": "/images/goods/Good357-32f3c5ed76-1.jpg",
+  "ingredients": [
+   "Курица",
+   "сухари"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "169",
+  "name": "Наггетсы в хрустящей панировке",
+  "description": "Курица, Панировка",
+  "price": 350,
+  "weight": "",
+  "pieces": "10 шт",
+  "category": "snacks",
+  "image": "/images/goods/Good169-a08b0b7d6d-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Панировка"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "346",
+  "name": "Сырные палочки",
+  "description": "Панировка, Сыр",
+  "price": 320,
+  "weight": "",
+  "pieces": "7 шт",
+  "category": "snacks",
+  "image": "/images/goods/Good346-86e1ed7672-1.jpg",
+  "ingredients": [
+   "Панировка",
+   "Сыр"
+  ],
+  "allergens": [],
+  "oldPrice": 350
+ },
+ {
+  "id": "166",
+  "name": "Кольца кальмара в кляре",
+  "description": "Кляр, Кольца кальмара",
+  "price": 390,
+  "weight": "180 гр",
+  "category": "snacks",
+  "image": "/images/goods/Good166-e4ce747901-1.jpg",
+  "ingredients": [
+   "Кляр",
+   "Кольца кальмара"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "274",
+  "name": "Крылья (в меру острые)",
+  "description": "Куриные крылья",
+  "price": 440,
+  "weight": "",
+  "pieces": "6 шт",
+  "category": "snacks",
+  "image": "/images/goods/Good274-adce69ab5b-1.jpg",
+  "ingredients": [
+   "Куриные крылья"
+  ],
+  "allergens": [],
+  "oldPrice": 460
+ },
+ {
+  "id": "167",
+  "name": "Креветки в кляре",
+  "description": "Тигровые креветки, Кляр",
+  "price": 550,
+  "weight": "",
+  "pieces": "6 шт",
+  "category": "snacks",
+  "image": "/images/goods/Good167-24f7fd0b06-1.jpg",
+  "ingredients": [
+   "Тигровые креветки",
+   "Кляр"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "275",
+  "name": "Мидии запеченные с сыром",
+  "description": "Кунжут, Сыр, мидии",
+  "price": 540,
+  "weight": "",
+  "pieces": "5 шт",
+  "category": "snacks",
+  "image": "/images/goods/Good275-1ab71a8d6c-1.jpg",
+  "ingredients": [
+   "Кунжут",
+   "Сыр",
+   "мидии"
+  ],
+  "allergens": [],
+  "oldPrice": 590
+ },
+ {
+  "id": "326",
+  "name": "Мидии запеченные острые",
+  "description": "Кунжут, Спайси соус, мидии",
+  "price": 540,
+  "weight": "",
+  "pieces": "5 шт",
+  "category": "snacks",
+  "image": "/images/goods/Good326-9229270267-1.jpg",
+  "ingredients": [
+   "Кунжут",
+   "Спайси соус",
+   "мидии"
+  ],
+  "allergens": [],
+  "oldPrice": 590
+ },
+ {
+  "id": "10",
+  "name": "Чука салат",
+  "description": "Кунжут, Чука салат, Ореховый соус",
+  "price": 290,
+  "weight": "100 гр",
+  "category": "salads",
+  "image": "/images/goods/Good10-eae2c28e67-1.png",
+  "ingredients": [
+   "Кунжут",
+   "Чука салат",
+   "Ореховый соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "248",
+  "name": "Салат Цезарь с курицей",
+  "description": "Курица, Помидор, Лист салата, сухари, соус",
+  "price": 440,
+  "weight": "",
+  "category": "salads",
+  "image": "/images/goods/Good248-11688459f2-1.jpg",
+  "ingredients": [
+   "Курица",
+   "Помидор",
+   "Лист салата",
+   "сухари",
+   "соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "249",
+  "name": "Цезарь с лососем",
+  "description": "Лосось, Помидор, Лист салата, сухари, соус",
+  "price": 490,
+  "weight": "",
+  "category": "salads",
+  "image": "/images/goods/Good249-914b3c1729-1.jpg",
+  "ingredients": [
+   "Лосось",
+   "Помидор",
+   "Лист салата",
+   "сухари",
+   "соус"
+  ],
+  "allergens": []
+ },
+ {
+  "id": "263",
+  "name": "Салат Цезарь с креветкой",
+  "description": "Креветка, Помидор, Лист салата, сухари, соус",
+  "price": 550,
+  "weight": "",
+  "category": "salads",
+  "image": "/images/goods/Good263-2c90a35b0c-1.jpg",
+  "ingredients": [
+   "Креветка",
+   "Помидор",
+   "Лист салата",
+   "сухари",
+   "соус"
+  ],
+  "allergens": []
+ }
+]

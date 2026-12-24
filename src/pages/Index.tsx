@@ -12,12 +12,10 @@ import AuthPopup from '@/components/AuthPopup';
 import CheckoutSheet from '@/components/CheckoutSheet';
 import FloatingCartButton from '@/components/FloatingCartButton';
 import FiltersPopup from '@/components/FiltersPopup';
-import DemoMenuToggle from '@/components/DemoMenuToggle';
 import { categories, getProductsByCategory, Product } from '@/data/products';
 import { ChevronUp } from 'lucide-react';
 import { useUIStore } from '@/store/uiStore';
 import { useCartStore } from '@/store/cartStore';
-import { useDemoStore } from '@/store/demoStore';
 import { useProductRoute } from '@/hooks/useProductRoute';
 import logo from '@/assets/logo.svg';
 
@@ -41,7 +39,6 @@ const Index = () => {
     sortOption,
   } = useUIStore();
   const { isOpen: isCartOpen, setIsOpen: setCartOpen } = useCartStore();
-  const menuDemo = useDemoStore((s) => s.menuDemo);
   const isOverlayOpen =
     !!selectedProduct || isMenuOpen || isAuthOpen || isCheckoutOpen || isCartOpen || isFiltersOpen;
   const swipeStartXRef = useRef<number | null>(null);
@@ -256,7 +253,7 @@ const Index = () => {
                 id="filtered"
                 name="Результаты фильтрации"
                 products={applyFiltersAndSort(
-                  categories.flatMap((category) => getProductsByCategory(category.id, menuDemo))
+                  categories.flatMap((category) => getProductsByCategory(category.id))
                 )}
               />
             ) : (
@@ -265,7 +262,7 @@ const Index = () => {
                   key={category.id}
                   id={category.id}
                   name={category.name}
-                  products={getProductsByCategory(category.id, menuDemo)}
+                  products={getProductsByCategory(category.id)}
                 />
               ))
             )}
@@ -352,7 +349,6 @@ const Index = () => {
       <AuthPopup />
       <CheckoutSheet />
       <FiltersPopup />
-      <DemoMenuToggle hidden={isOverlayOpen} />
       
       {/* Scroll To Top */}
       <button

@@ -46,19 +46,13 @@ export const getProductImage = (imageKey: string): string => {
   return productImages[imageKey] || defaultProductImage;
 };
 
+/** Новые фото сняты на цветном фоне: их показываем во всю карточку, без полей */
+export const isFullFramePhoto = (product: Product): boolean => product.image.startsWith('/images/menu/');
+
 export const getProductImageForProduct = (product: Product): string => {
   const imageKey = product.image;
   if (!imageKey) return defaultProductImage;
   if (imageKey.startsWith('http')) return imageKey;
-  if (imageKey.startsWith('/Роллы-все_files/')) {
-    // Картинки роллов скачаны в public/Роллы-все_files — берём их из репозитория,
-    // а не с окинава36.рф (там ссылки поменялись и часть фото перестала грузиться).
-    const base = import.meta.env.BASE_URL || '/';
-    return `${base.replace(/\/$/, '')}/${imageKey.replace(/^\//, '')}`;
-  }
-  if (imageKey.startsWith('/files/images/cache/')) {
-    return `https://xn--36-6kcaj8anzg.xn--p1ai${imageKey}`;
-  }
   if (imageKey.startsWith('/')) {
     const base = import.meta.env.BASE_URL || '/';
     return `${base.replace(/\/$/, '')}/${imageKey.replace(/^\//, '')}`;

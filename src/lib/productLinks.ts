@@ -1,14 +1,4 @@
-import {
-  Product,
-  categories,
-  getProductsByCategory,
-  products,
-  setsProducts,
-  sushiProducts,
-  pizzaProducts,
-  snacksProducts,
-  myboxProducts,
-} from '@/data/products';
+import { Product, categories, getProductsByCategory, products } from '@/data/products';
 
 /**
  * Своя ссылка у каждого товара: /<категория>/<название-латиницей>,
@@ -39,8 +29,8 @@ const buildIndex = () => {
   slugById = new Map();
   productBySlug = new Map();
   // Сначала то, что реально показано в меню, — им достаются адреса без номера
-  const shown = categories.flatMap((c) => getProductsByCategory(c.id, 'default'));
-  const all = [...shown, ...myboxProducts, ...products, ...setsProducts, ...sushiProducts, ...pizzaProducts, ...snacksProducts];
+  const shown = categories.flatMap((c) => getProductsByCategory(c.id));
+  const all = [...shown, ...products];
   for (const p of all) {
     if (slugByProduct.has(p)) continue;
     const base = slugify(p.name) || slugify(p.id) || 'tovar';

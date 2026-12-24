@@ -2,13 +2,12 @@ import { useState, useEffect } from 'react';
 import { X, Heart, Minus, Plus, AlertCircle, Ruler } from 'lucide-react';
 import { useUIStore } from '@/store/uiStore';
 import { useCartStore } from '@/store/cartStore';
-import { getProductImageForProduct } from '@/lib/images';
+import { getProductImage, getProductImageForProduct, isFullFramePhoto } from '@/lib/images';
 import { useSwipeClose } from '@/hooks/useSwipeClose';
 import { toast } from '@/hooks/use-toast';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { useProductImageContext } from '@/components/ProductImageProvider';
 import SetCompositionRow from '@/components/SetCompositionRow';
-import MyboxProductPopup from '@/components/MyboxProductPopup';
 
 const ProductPopup = () => {
   const { selectedProduct, setSelectedProduct } = useUIStore();
@@ -32,7 +31,8 @@ const ProductPopup = () => {
   const [isBackdropHover, setIsBackdropHover] = useState(false);
   
   const imageUrl = selectedProduct 
-    ? (customImages[selectedProduct.image] || getProductImageForProduct(selectedProduct))
+    ? (customImages[selectedProduct.image] ||
+        (selectedProduct.detailImage ? getProductImage(selectedProduct.detailImage) : getProductImageForProduct(selectedProduct)))
     : '';
 
   const handleClose = () => {
@@ -68,8 +68,7 @@ const ProductPopup = () => {
   
 
   if (!selectedProduct) return null;
-  // Демо «Стиль MyBox»: своё окно товара в их оформлении
-  if (selectedProduct.id.startsWith('mb-')) return <MyboxProductPopup />;
+  const isFullFrame = isFullFramePhoto(selectedProduct);
   const desc = (selectedProduct.description || '').trim();
   const normalizeText = (t: string) =>
     t
@@ -143,7 +142,7 @@ const ProductPopup = () => {
             <img
               src={imageUrl}
               alt={selectedProduct.name}
-              className="w-full h-full object-contain p-8 mix-blend-multiply"
+              className={`w-full h-full ${isFullFrame ? 'object-cover' : 'object-contain p-8 mix-blend-multiply'}`}
             />
             <button
               type="button"
@@ -270,7 +269,7 @@ const ProductPopup = () => {
             <img
               src={imageUrl}
               alt={selectedProduct.name}
-              className="w-full h-auto object-contain p-2"
+              className={`w-full ${isFullFrame ? 'aspect-square object-cover' : 'h-auto object-contain p-2'}`}
             />
             
           {/* Favorite */}
